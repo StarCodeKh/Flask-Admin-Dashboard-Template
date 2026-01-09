@@ -1,0 +1,3855 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <title>
+   FAQ's | StarCode &amp; Dashboards Template
+  </title>
+  <meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport"/>
+  <meta content="Admin &amp; Dashboards Template" name="description">
+   <meta content="Codebucks" name="author"/>
+   <!-- layout setup -->
+   <script src="assets/js/layout-setup.js" type="module">
+   </script>
+   <!-- App favicon -->
+   <link href="assets/images/favicon.png" rel="shortcut icon"/>
+   <!-- Simplebar Css -->
+   <link href="assets/libs/simplebar/simplebar.min.css" rel="stylesheet"/>
+   <!-- Swiper Css -->
+   <link href="assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+   <!-- Nouislider Css -->
+   <link href="assets/libs/nouislider/nouislider.min.css" rel="stylesheet"/>
+   <!-- Bootstrap Css -->
+   <link href="assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet" type="text/css"/>
+   <!--icons css-->
+   <link href="assets/css/icons.min.css" rel="stylesheet" type="text/css"/>
+   <!-- App Css-->
+   <link href="assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css"/>
+  </meta>
+ </head>
+ <body>
+  <!-- begin::App -->
+  <div id="layout-wrapper">
+   <!-- Begin Header -->
+   <header class="app-header" id="appHeader">
+    <div class="container-fluid w-100">
+     <div class="d-flex justify-content-between align-items-center">
+      <div class="d-inline-flex align-items-center gap-2">
+       <a class="align-items-end logo-main d-none me-5" href="index.html">
+        <img alt="Dark Logo" class="logo-dark" height="35" src="assets/images/logo-md.png" width="34"/>
+        <h3 class="text-body-emphasis fw-bolder mb-0 ms-1">
+         StarCode
+        </h3>
+       </a>
+       <button aria-label="Toggle Sidebar" class="vertical-toggle btn header-btn" id="toggleSidebar" type="button">
+        <i class="bi bi-arrow-bar-left header-icon">
+        </i>
+       </button>
+       <button aria-label="Toggle Menu" class="horizontal-toggle btn header-btn d-none" id="toggleHorizontal" type="button">
+        <i class="ri-menu-2-line header-icon">
+        </i>
+       </button>
+       <!-- Search Bar -->
+       <div class="form-icon right d-none d-md-block" data-bs-target="#searchModal" data-bs-toggle="modal">
+        <input class="form-control form-control-icon bg-transparent rounded-pill min-w-300px" id="Search" placeholder="Search" required="" type="text"/>
+        <div class="search-btn">
+         <div>
+          <i class="ri-search-line text-muted fs-16">
+          </i>
+         </div>
+         <div>
+          <span class="badge bg-light-subtle text-muted">
+           CTRL D
+          </span>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="flex-shrink-0 d-flex align-items-center gap-4">
+       <div class="d-flex gap-2 align-items-center">
+        <div class="dropdown pe-dropdown-mega d-none d-md-block">
+         <button aria-expanded="false" aria-label="Notifications" class="btn header-btn" data-bs-toggle="dropdown" type="button">
+          <i class="bi bi-bell">
+          </i>
+          <div class="icon-dot">
+          </div>
+         </button>
+         <div class="dropdown-menu dropdown-mega-md header-dropdown-menu pe-noti-dropdown-menu p-0">
+          <div class="p-3 border-bottom">
+           <h6 class="d-flex align-items-center mb-0">
+            Notification
+            <span class="badge bg-success-subtle text-success ms-auto">
+             4 Unread
+            </span>
+           </h6>
+          </div>
+          <div>
+           <div class="noti-item">
+            <div class="avatar-md d-flex align-items-center justify-content-center bg-success-subtle text-success fs-16">
+             <i class="bi bi-bag-check-fill">
+             </i>
+            </div>
+            <div class="flex-grow-1">
+             <a class="text-decoration-none stretched-link" href="#!">
+              <h6 class="mb-1 fw-semibold">
+               Item Back in Stock
+              </h6>
+             </a>
+             <p class="text-muted mb-2 fs-12 mb-2">
+              Today, 02:45 PM
+             </p>
+             <div class="p-2 bg-body-tertiary bg-opacity-50 rounded">
+              <p class="mb-0 lh-base fs-13">
+               Good news! The item you wanted is back in stock. Grab it before itâs gone again!
+              </p>
+             </div>
+            </div>
+            <a class="position-absolute top-0 end-0 mt-2 me-3 fs-18 link link-danger z-1" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+           <div class="noti-item">
+            <img alt="Avatar Iamge" class="avatar-md" src="assets/images/avatar/avatar-8.jpg"/>
+            <div>
+             <a class="stretched-link" href="#!">
+              <h6 class="mb-1 text-muted">
+               <strong class="fw-semibold text-body">
+                Donald
+               </strong>
+               <i class="ri-heart-3-fill text-danger ms-1">
+               </i>
+              </h6>
+             </a>
+             <p class="text-muted mb-0 fs-12 mb-2">
+              Friday, 11:29 PM
+             </p>
+            </div>
+            <a class="position-absolute top-10 end-0 fs-18 z-1 link link-danger me-3" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+           <div class="noti-item">
+            <div class="avatar-md d-flex align-items-center justify-content-center bg-danger-subtle text-danger fs-16">
+             <i class="bi bi-fire">
+             </i>
+            </div>
+            <div>
+             <a class="stretched-link" href="#!">
+              <h6 class="mb-2">
+               Birthday Reminder
+              </h6>
+             </a>
+             <p class="text-muted mb-2 fs-12 mb-2">
+              Tuesday, 02:45 PM
+             </p>
+             <div class="p-2 bg-body-tertiary bg-opacity-50 rounded">
+              <p class="mb-0 lh-base fs-13">
+               Donât forget! Itâs Emily birthday tomorrow. Send them a message!
+              </p>
+             </div>
+            </div>
+            <a class="position-absolute top-10 end-0 fs-18 z-1 link link-danger me-3" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+           <div class="noti-item">
+            <img alt="Avatar Image" class="avatar-md" src="assets/images/avatar/avatar-5.jpg"/>
+            <div>
+             <a class="stretched-link" href="#!">
+              <h6 class="mb-1 text-muted">
+               <strong class="fw-semibold text-body">
+                Richard
+               </strong>
+               <i class="bi bi-person-plus-fill text-primary fs-16 ms-1">
+               </i>
+              </h6>
+             </a>
+             <p class="text-muted mb-0 fs-12">
+              Monday, 07:14 AM
+             </p>
+            </div>
+            <a class="position-absolute top-10 end-0 fs-18 z-1 link link-danger me-3" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+           <div class="noti-item">
+            <img alt="Avatar Image" class="avatar-md" src="assets/images/avatar/avatar-4.jpg"/>
+            <div>
+             <a class="stretched-link" href="#!">
+              <h6 class="mb-2">
+               Olivia
+               <strong class="fw-normal text-muted fs-13">
+                liked your recent post
+               </strong>
+              </h6>
+             </a>
+             <p class="text-muted mb-0 fs-12">
+              Thursday 3:20 PM
+             </p>
+            </div>
+            <a class="position-absolute top-10 end-0 fs-18 z-1 link link-danger me-3" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+           <div class="noti-item">
+            <img alt="Avatar Image" class="avatar-md" src="assets/images/avatar/avatar-1.jpg"/>
+            <div>
+             <a class="stretched-link" href="#!">
+              <h6 class="mb-2 text-body">
+               Mia
+               <strong class="fw-normal text-muted fs-13">
+                shared a file in Marketing Campaign
+               </strong>
+              </h6>
+             </a>
+             <p class="text-muted mb-3 fs-12">
+              Thursday 3:20 PM
+             </p>
+             <div class="d-flex align-items-center gap-2 p-2 position-relative z-1 border rounded">
+              <div class="avatar-md d-flex align-items-center rounded justify-content-center flex-shrink-0 bg-danger-subtle text-danger">
+               <i class="bi bi-file-pdf">
+               </i>
+              </div>
+              <div class="flex-grow-1">
+               <a href="#!">
+                <h6 class="mb-2">
+                 Campaign_Strategy.mp4
+                </h6>
+               </a>
+               <p class="mb-0 text-muted fs-12">
+                MP4 | 14 MB
+               </p>
+              </div>
+             </div>
+            </div>
+            <a class="position-absolute top-10 end-0 fs-18 z-1 link link-danger me-3" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="dropdown pe-dropdown-mega d-none d-md-block">
+         <button aria-expanded="false" aria-label="Messages" class="btn btn-icon header-btn" data-bs-toggle="dropdown" type="button">
+          <i class="bi bi-cart position-relative">
+          </i>
+          <div class="icon-dot">
+          </div>
+         </button>
+         <ul class="dropdown-menu dropdown-mega-md header-dropdown-menu p-0">
+          <div class="card mb-0">
+           <div class="p-5 border-bottom d-flex justify-content-between align-items-center">
+            <h5 class="card-title">
+             Cart Items
+            </h5>
+            <span class="badge text-primary bg-primary-subtle">
+             3
+            </span>
+           </div>
+           <ul class="list-unstyled list-none mb-0 p-4" id="header-cart-items-scroll">
+            <li class="cart-item">
+             <div class="d-flex items-start cart-dropdown-item">
+              <img alt="img" class="avatar-lg me-4 p-1 rounded border" src="assets/images/product/img-02.png"/>
+              <div class="flex-grow-1">
+               <div>
+                <h6>
+                 <a class="text-reset" href="apps-ecommerce-products-details.html">
+                  Stop Watch
+                 </a>
+                </h6>
+                <p class="mb-0 fs-12 text-muted">
+                 Quantity:
+                 <span>
+                  2 x $159
+                 </span>
+                </p>
+               </div>
+              </div>
+              <div class="d-flex align-items-center px-2">
+               <h6 class="m-0 fw-normal">
+                $
+                <span class="cart-item-price">
+                 318
+                </span>
+               </h6>
+              </div>
+              <div class="ps-2 d-flex">
+               <button class="btn btn-sm" type="button">
+                <i class="ri-close-fill fs-16">
+                </i>
+               </button>
+              </div>
+             </div>
+            </li>
+            <li class="cart-item">
+             <div class="d-flex items-start cart-dropdown-item">
+              <img alt="img" class="avatar-lg me-4 p-1 rounded border" src="assets/images/product/img-03.png"/>
+              <div class="flex-grow-1">
+               <div>
+                <h6>
+                 <a class="text-reset" href="apps-ecommerce-products-details.html">
+                  Jeens Shoes
+                 </a>
+                </h6>
+                <p class="mb-0 fs-12 text-muted">
+                 Quantity:
+                 <span>
+                  1 x $399
+                 </span>
+                </p>
+               </div>
+              </div>
+              <div class="d-flex align-items-center px-2">
+               <h6 class="m-0 fw-normal">
+                $
+                <span class="cart-item-price">
+                 399
+                </span>
+               </h6>
+              </div>
+              <div class="ps-2 d-flex">
+               <button class="btn btn-sm" type="button">
+                <i class="ri-close-fill fs-16">
+                </i>
+               </button>
+              </div>
+             </div>
+            </li>
+            <li class="cart-item">
+             <div class="d-flex items-start cart-dropdown-item">
+              <img alt="img" class="avatar-lg me-4 p-1 rounded border" src="assets/images/product/img-04.png"/>
+              <div class="flex-grow-1">
+               <div>
+                <h6>
+                 <a class="text-reset" href="apps-ecommerce-products-details.html">
+                  Solder Less T-shirt
+                 </a>
+                </h6>
+                <p class="mb-0 fs-12 text-muted">
+                 Quantity:
+                 <span>
+                  3 x $259
+                 </span>
+                </p>
+               </div>
+              </div>
+              <div class="d-flex align-items-center px-2">
+               <h6 class="m-0 fw-normal">
+                $
+                <span class="cart-item-price">
+                 777
+                </span>
+               </h6>
+              </div>
+              <div class="ps-2 d-flex">
+               <button class="btn btn-sm" type="button">
+                <i class="ri-close-fill fs-16">
+                </i>
+               </button>
+              </div>
+             </div>
+            </li>
+           </ul>
+           <div class="px-5 py-4 bg-light-subtle d-flex justify-content-between align-items-center">
+            <h6 class="mb-0">
+             Order Total:
+            </h6>
+            <span class="fw-semibold">
+             $1494.00
+            </span>
+           </div>
+           <div class="p-5 d-flex justify-content-end gap-3">
+            <a href="apps-ecommerce-cart.html">
+             <button class="btn btn-light" type="button">
+              View Cart
+             </button>
+            </a>
+            <a class="btn btn-primary view-checkout" href="apps-ecommerce-checkout.html">
+             Checkout
+            </a>
+           </div>
+          </div>
+         </ul>
+        </div>
+        <button class="btn header-btn d-block d-md-none" data-bs-target="#searchModal" data-bs-toggle="modal" type="button">
+         <i class="ri-search-line">
+         </i>
+        </button>
+        <button aria-controls="offcanvasRight" aria-label="Settings" class="btn header-btn d-none d-md-block" data-bs-target="#offcanvasRight" data-bs-toggle="offcanvas" type="button">
+         <i class="bi bi-gear">
+         </i>
+        </button>
+       </div>
+       <div class="dark-mode-btn" id="toggleMode">
+        <button aria-label="Switch to light mode" class="btn header-btn active" id="lightModeBtn" type="button">
+         <i class="bi bi-brightness-high">
+         </i>
+        </button>
+        <button aria-label="Switch to Dark mode" class="btn header-btn" id="darkModeBtn" type="button">
+         <i class="bi bi-moon-stars">
+         </i>
+        </button>
+       </div>
+       <div class="dropdown pe-dropdown-mega d-none d-md-block">
+        <button aria-expanded="false" class="header-profile-btn btn gap-1 text-start" data-bs-toggle="dropdown" type="button">
+         <div class="d-none d-xl-block pe-2">
+          <span class="d-block mb-0 fs-12 fw-semibold">
+           StarCode
+          </span>
+          <span class="d-block mb-0 fs-10 text-muted">
+           starcodekh@gmail.com
+          </span>
+         </div>
+         <span class="header-btn btn position-relative">
+          <img alt="Avatar Image" class="img-fluid rounded-circle" src="assets/images/avatar/avatar-3.jpg"/>
+         </span>
+        </button>
+        <div class="dropdown-menu dropdown-mega-sm header-dropdown-menu p-3">
+         <div class="border-bottom pb-2 mb-2 d-flex align-items-center gap-2">
+          <img alt="Avatar Image" class="avatar-md" src="assets/images/avatar/avatar-3.jpg"/>
+          <div>
+           <a href="javascript:void(0)">
+            <h6 class="mb-0 lh-base">
+             StarCode
+            </h6>
+           </a>
+           <p class="mb-0 fs-13 text-muted">
+            starcodekh@gmail.com
+           </p>
+          </div>
+         </div>
+         <ul class="list-unstyled mb-1 border-bottom pb-1">
+          <li>
+           <a class="dropdown-item" href="pages-profile.html">
+            <i class="bi bi-person me-2">
+            </i>
+            View Profile
+           </a>
+          </li>
+          <li>
+           <a class="dropdown-item" href="pages-profile.html">
+            <i class="bi bi-gear me-2">
+            </i>
+            Settings
+           </a>
+          </li>
+          <li>
+           <a class="dropdown-item" href="pages-billing-subscription.html">
+            <i class="bi bi-award me-2">
+            </i>
+            Subscription
+           </a>
+          </li>
+         </ul>
+         <ul class="list-unstyled mb-1 border-bottom pb-1">
+          <li>
+           <a class="dropdown-item" href="javascript:void(0)">
+            <i class="bi bi-clock me-2">
+            </i>
+            ChangLog
+           </a>
+          </li>
+          <li>
+           <a class="dropdown-item" href="pages-pricing.html">
+            <i class="bi bi-currency-dollar">
+            </i>
+            Pricing
+           </a>
+          </li>
+          <li>
+           <a class="dropdown-item" href="javascript:void(0)">
+            <i class="bi bi-headset me-2">
+            </i>
+            Support
+           </a>
+          </li>
+         </ul>
+         <ul class="list-unstyled mb-0">
+          <li>
+           <a class="dropdown-item" href="auth-signout.html">
+            <i class="bi bi-box-arrow-right me-2">
+            </i>
+            Sign Out
+           </a>
+          </li>
+         </ul>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </header>
+   <!-- END Header -->
+   <!-- Search Modal -->
+   <div aria-hidden="true" aria-labelledby="searchModalLabel" class="modal fade search-modal" data-bs-backdrop="static" data-bs-keyboard="false" id="searchModal" tabindex="-1">
+    <div class="modal-dialog">
+     <div class="modal-content">
+      <div class="modal-header d-block">
+       <div class="form-icon">
+        <input class="form-control form-control-icon" id="searchInputInModal" placeholder="Search" required="" type="text"/>
+        <div class="search-btn w-44px">
+         <i class="ri-search-line text-muted fs-16">
+         </i>
+        </div>
+        <button aria-label="Close" class="btn-close position-absolute end-0 top-50 translate-middle-y d-inline-block m-0" data-bs-dismiss="modal" type="button">
+        </button>
+       </div>
+      </div>
+      <div class="modal-body" data-simplebar="" id="list-items">
+       <ul class="list-unstyled mb-0" id="searchList">
+       </ul>
+      </div>
+     </div>
+    </div>
+   </div>
+   <aside class="pe-app-sidebar" id="sidebar">
+    <div class="pe-app-sidebar-logo px-6 d-flex align-items-center position-relative">
+     <!--begin::Brand Image-->
+     <a class="d-flex align-items-end logo-main" href="index.html">
+      <img alt="Dark Logo" class="logo-dark" height="35" src="assets/images/logo-md.png" width="34"/>
+      <img alt="Light Logo" class="logo-light" height="35" src="assets/images/logo-md-light.png" width="34"/>
+      <h3 class="text-body-emphasis fw-bolder mb-0 ms-1">
+       StarCode
+      </h3>
+     </a>
+     <button class="btn btn-sm p-0 fs-16 text-body-emphasis ms-auto float-end d-none icon-hover-btn d-none" id="sidebarDefaultArrow" type="button">
+      <i class="ri-arrow-right-line fs-5">
+      </i>
+     </button>
+     <!--end::Brand Image-->
+    </div>
+    <nav class="pe-app-sidebar-menu nav nav-pills" data-simplebar="" id="sidebar-simplebar">
+     <div class="d-flex align-items-start flex-column w-100">
+      <ul class="pe-main-menu list-unstyled">
+       <!-- Main Menu -->
+       <li class="pe-menu-title">
+        Main
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseDashboards" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseDashboards">
+         <i class="ri-dashboard-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Dashboards
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseDashboards">
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="index.html">
+           E-Commerece
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="dashboard-school.html">
+           School
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="dashboard-analytics.html">
+           Sales Analytics
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="dashboard-media.html">
+           Social Media
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseApplications" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseApplications">
+         <i class="ri-apps-2-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Applications
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseApplications">
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="apps-calendar.html">
+           Calendar
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="apps-chat.html">
+           Chat
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="apps-email.html">
+           Email
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="apps-kanban.html">
+           Kanban
+          </a>
+         </li>
+         <li class="pe-slide-item pe-has-sub">
+          <a aria-controls="collapseECommerce" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseECommerce">
+           <span class="pe-nav-sub-content">
+            E-Commerce
+           </span>
+           <i class="ri-arrow-down-s-line pe-nav-arrow">
+           </i>
+          </a>
+          <ul class="pe-slide-menu collapse" id="collapseECommerce">
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-products.html">
+             Products
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-products-list.html">
+             Product List
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-products-details.html">
+             Product Details
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-create-products.html">
+             Create Product
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-customer.html">
+             Customer
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-customer-details.html">
+             Customer Details
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-order.html">
+             Orders
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-order-details.html">
+             Order Details
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-cart.html">
+             Cart
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-checkout.html">
+             Checkout
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-wishlist.html">
+             Wishlist
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li class="pe-slide-item pe-has-sub">
+          <a aria-controls="collapseSchool" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseSchool">
+           <span class="pe-nav-sub-content">
+            School
+           </span>
+           <i class="ri-arrow-down-s-line pe-nav-arrow">
+           </i>
+          </a>
+          <ul class="pe-slide-menu collapse" id="collapseSchool">
+           <li class="pe-slide-item pe-has-sub">
+            <a aria-controls="collapseStudents" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseStudents">
+             <span class="pe-nav-sub-content">
+              Student
+             </span>
+             <i class="ri-arrow-down-s-line pe-nav-arrow">
+             </i>
+            </a>
+            <ul class="pe-slide-menu collapse" id="collapseStudents">
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="apps-school-students.html">
+               All Students
+              </a>
+             </li>
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="apps-school-admission-form.html">
+               Admission Form
+              </a>
+             </li>
+            </ul>
+           </li>
+           <li class="pe-slide-item pe-has-sub">
+            <a aria-controls="collapseTeacher" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseTeacher">
+             <span class="pe-nav-sub-content">
+              Teacher
+             </span>
+             <i class="ri-arrow-down-s-line pe-nav-arrow">
+             </i>
+            </a>
+            <ul class="pe-slide-menu collapse" id="collapseTeacher">
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="apps-teacher.html">
+               All Teacher
+              </a>
+             </li>
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="apps-teacher-schedule.html">
+               Schedule
+              </a>
+             </li>
+            </ul>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-school-parents.html">
+             Parents
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-school-courses.html">
+             Course
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-school-exam.html">
+             Exam
+            </a>
+           </li>
+          </ul>
+         </li>
+        </ul>
+       </li>
+       <!-- Pages -->
+       <li class="pe-menu-title">
+        Pages
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseAuth" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseAuth">
+         <i class="ri-user-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Authentication
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseAuth">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Authentication
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-signin.html">
+           Sign in
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-signup.html">
+           Register
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-forgot-password.html">
+           Forgot Password
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-two-step-verify.html">
+           Two Step Verification
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-reset-password.html">
+           Reset Password
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-email-verify.html">
+           Email Verification
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-signout.html">
+           Sign out
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapsePages" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapsePages">
+         <i class="ri-pages-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Pages
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapsePages">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Pages
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-starter.html">
+           Starter Page
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-profile.html">
+           Profile
+          </a>
+         </li>
+         <li class="pe-slide-item pe-has-sub">
+          <a aria-controls="collapseBlogs" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseBlogs">
+           <span class="pe-nav-sub-content">
+            Blogs
+           </span>
+           <i class="ri-arrow-down-s-line pe-nav-arrow">
+           </i>
+          </a>
+          <ul class="pe-slide-menu collapse" id="collapseBlogs">
+           <li class="slide pe-nav-content1">
+            <a href="javascript:void(0)">
+             Blog
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="pages-blog-list.html">
+             Blog List
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="pages-blog-details.html">
+             Blog Details
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="pages-blog-create.html">
+             Create Blog
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-pricing.html">
+           Pricing
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-privacy-policy.html">
+           Privacy Policy
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-terms-conditions.html">
+           Terms &amp; Conditions
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-timeline.html">
+           Timeline
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-faqs.html">
+           FAQs
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-billing-subscription.html">
+           Billing &amp; Subscription
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="not-authorize.html">
+           Not Authorized
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="coming-soon.html">
+           Comming Soon
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="under-maintenance.html">
+           Maintenance
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="error.html">
+           Error
+          </a>
+         </li>
+        </ul>
+       </li>
+       <!-- Components -->
+       <li class="pe-menu-title">
+        Components
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseBaseUI" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseBaseUI">
+         <i class="ri-pencil-ruler-2-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Base UI
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseBaseUI">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Base UI
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-accordions.html">
+           Accordions
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-alerts.html">
+           Alert
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-avatars.html">
+           Avatar
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-badges.html">
+           Badge
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-breadcrumbs.html">
+           Breadcrumb
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-buttons.html">
+           Buttons
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-button-group.html">
+           Button Group
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-card.html">
+           Cards
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-cookie.html">
+           Cookie
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-carousel.html">
+           Carousel
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-dropdowns.html">
+           Dropdown
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-images-figures.html">
+           Images &amp; Figures
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-links.html">
+           Links
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-list.html">
+           List Group
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tabs.html">
+           Nav &amp; Tabs
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-pagination.html">
+           Pagination
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-popover.html">
+           Popovers
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-progress.html">
+           Progress
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-spinner.html">
+           Spinners
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-separator.html">
+           Separator
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-modal.html">
+           Modal
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-offcanvas.html">
+           Offcanvas
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-placeholders.html">
+           Placeholders
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-toast.html">
+           Toasts
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tooltips.html">
+           Tooltips
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-typography.html">
+           Typography
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-utilities.html">
+           Utilities
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseAdvancedUI" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseAdvancedUI">
+         <i class="ri-color-filter-ai-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Advanced UI
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseAdvancedUI">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Advanced UI
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-block.html">
+           Block
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-countup.html">
+           Count Up
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-draggable-cards.html">
+           Draggable Cards
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-media-player.html">
+           Media Player
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-ratings.html">
+           Rating
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-ribbons.html">
+           Ribbons
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-scrollspy.html">
+           Scroll Spy
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-sortable-js.html">
+           Sortable JS
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-sweetalert2.html">
+           Sweet Alert
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-advance-swiper.html">
+           Swiper JS
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tour.html">
+           Tour
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-treeview.html">
+           Tree View
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseFroms" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseFroms">
+         <i class="ri-information-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Forms
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseFroms">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Forms
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-elements.html">
+           Input
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-checkboxs-radios.html">
+           Checkbox &amp; Radios
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-input-group.html">
+           Inout Group
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-select.html">
+           Form Select
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-range.html">
+           Range Slider
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-input-spin.html">
+           Input Spin
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-input-masks.html">
+           Input Masks
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-file-uploads.html">
+           File Uploads
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-date-picker.html">
+           Date,Time Picker
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-floating-labels.html">
+           Floating Label
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-layout.html">
+           Form Layout
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-editor.html">
+           Editor
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-validation.html">
+           Form Validation
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-wizards.html">
+           Form Wizards
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-advanced.html">
+           Form Advanced
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseTables" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseTables">
+         <i class="ri-table-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Tables
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseTables">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Tables
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tables-basic.html">
+           Basic Tables
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tables-listjs.html">
+           List JS Table
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tables-gridjs.html">
+           Grid JS Table
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tables-datatables.html">
+           Datatables
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseCharts" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseCharts">
+         <i class="ri-line-chart-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Charts
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseCharts">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Charts
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="chart-apex-line.html">
+           Apex Charts
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="chart-js-chart.html">
+           Chartjs Charts
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="echart-chart.html">
+           Echart Charts
+          </a>
+         </li>
+        </ul>
+       </li>
+       <!-- Icons & Maps -->
+       <li class="pe-menu-title">
+        Icons &amp; Maps
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseIcons" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseIcons">
+         <i class="ri-compasses-2-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Icons
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseIcons">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Icons
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="icons-remix.html">
+           Remix Icons
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="icons-bootstrap.html">
+           Bootstrap Icons
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseMaps" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMaps">
+         <i class="ri-compass-3-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Maps
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseMaps">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Maps
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="google-maps.html">
+           Google Maps
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="maps-leaflet.html">
+           Leaflet Maps
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="maps-vector.html">
+           Vector Maps
+          </a>
+         </li>
+        </ul>
+       </li>
+       <!-- Other -->
+       <li class="pe-menu-title">
+        Other
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseMenuLavels" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenuLavels">
+         <i class="ri-flow-chart pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Menu levels
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseMenuLavels">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Menu levels
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="#!">
+           Level 1.1
+          </a>
+         </li>
+         <li class="pe-slide-item pe-has-sub">
+          <a aria-controls="collapseMenuLavels2" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenuLavels2">
+           <span class="pe-nav-sub-content">
+            Level 1.2
+           </span>
+           <i class="ri-arrow-down-s-line pe-nav-arrow">
+           </i>
+          </a>
+          <ul class="pe-slide-menu collapse" id="collapseMenuLavels2">
+           <li class="slide pe-nav-content1">
+            <a href="javascript:void(0)">
+             Level 1.2
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="#!">
+             Level 2.1
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="#!">
+             Level 2.2
+            </a>
+           </li>
+           <li class="pe-slide-item pe-has-sub">
+            <a aria-controls="collapseMenuLavels3" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenuLavels3">
+             <span class="pe-nav-sub-content">
+              Level 2.3
+             </span>
+             <i class="ri-arrow-down-s-line pe-nav-arrow">
+             </i>
+            </a>
+            <ul class="pe-slide-menu collapse" id="collapseMenuLavels3">
+             <li class="slide pe-nav-content1">
+              <a href="javascript:void(0)">
+               Level 2.3
+              </a>
+             </li>
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="#!">
+               Level 3.1
+              </a>
+             </li>
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="#!">
+               Level 3.2
+              </a>
+             </li>
+            </ul>
+           </li>
+          </ul>
+         </li>
+        </ul>
+       </li>
+      </ul>
+      
+     </div>
+    </nav>
+   </aside>
+   <aside class="pe-app-sidebar horizontal-sidebar" id="horizontal-aside">
+    <!-- data-simplebar id="sidebar-simplebar" -->
+    <nav class="pe-app-sidebar-menu nav nav-pills">
+     <ul class="pe-horizontal-menu mb-0 list-unstyled" id="horizontal-menu">
+      <!-- Main Menu -->
+      <li class="pe-menu-title">
+       Main
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapseDashboards" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseDashboards">
+        <i class="ri-dashboard-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         Dashboards
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" id="collapseDashboards">
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="index.html">
+          E-Commerece
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="dashboard-school.html">
+          School
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="dashboard-analytics.html">
+          Sales Analytics
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="dashboard-media.html">
+          Social Media
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapseApplications" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseApplications">
+        <i class="ri-apps-2-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         Applications
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" id="collapseApplications">
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="apps-calendar.html">
+          Calendar
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="apps-chat.html">
+          Chat
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="apps-email.html">
+          Email
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="apps-kanban.html">
+          Kanban
+         </a>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseECommerce" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseECommerce">
+          <span class="pe-nav-sub-content">
+           E-Commerce
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseECommerce">
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-products.html">
+            Products
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-products-list.html">
+            Product List
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-products-details.html">
+            Product Details
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-create-products.html">
+            Create Product
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-customer.html">
+            Customer
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-customer-details.html">
+            Customer Details
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-order.html">
+            Orders
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-order-details.html">
+            Order Details
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-cart.html">
+            Cart
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-checkout.html">
+            Checkout
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-wishlist.html">
+            Wishlist
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseSchool" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseSchool">
+          <span class="pe-nav-sub-content">
+           School
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseSchool">
+          <li class="pe-slide-item pe-has-sub">
+           <a aria-controls="collapseStudent" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseStudents">
+            <span class="pe-nav-sub-content">
+             Student
+            </span>
+            <i class="ri-arrow-down-s-line pe-nav-arrow">
+            </i>
+           </a>
+           <ul class="pe-slide-menu collapse" id="collapseStudents">
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="apps-school-students.html">
+              All Students
+             </a>
+            </li>
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="apps-school-admission-form.html">
+              Admission Form
+             </a>
+            </li>
+           </ul>
+          </li>
+          <li class="pe-slide-item pe-has-sub">
+           <a aria-controls="collapseTeacher" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseTeacher">
+            <span class="pe-nav-sub-content">
+             Teacher
+            </span>
+            <i class="ri-arrow-down-s-line pe-nav-arrow">
+            </i>
+           </a>
+           <ul class="pe-slide-menu collapse" id="collapseTeacher">
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="apps-teacher.html">
+              All Teacher
+             </a>
+            </li>
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="apps-teacher-schedule.html">
+              Schedule
+             </a>
+            </li>
+           </ul>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-school-parents.html">
+            Parents
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-school-courses.html">
+            Course
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-school-exam.html">
+            Exam
+           </a>
+          </li>
+         </ul>
+        </li>
+       </ul>
+      </li>
+      <!-- Pages -->
+      <li class="pe-menu-title">
+       Pages
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapseAuth" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseAuth">
+        <i class="ri-user-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         Authentication
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" id="collapseAuth">
+        <li class="slide pe-nav-content1">
+         <a href="javascript:void(0)">
+          Authentication
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-signin.html">
+          Sign in
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-signup.html">
+          Register
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-forgot-password.html">
+          Forgot Password
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-two-step-verify.html">
+          Two Step Verification
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-reset-password.html">
+          Reset Password
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-email-verify.html">
+          Email Verification
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="coming-soon.html">
+          Log out
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapsePages" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapsePages">
+        <i class="ri-pages-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         Pages
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" id="collapsePages">
+        <li class="slide pe-nav-content1">
+         <a href="javascript:void(0)">
+          Pages
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-starter.html">
+          Starter Page
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-profile.html">
+          Profile
+         </a>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseBlogs" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseBlogs">
+          <span class="pe-nav-sub-content">
+           Blogs
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseBlogs">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Blog
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="pages-blog-list.html">
+            Blog List
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="pages-blog-details.html">
+            Blog Details
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="pages-blog-create.html">
+            Create Blog
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-pricing.html">
+          Pricing
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-privacy-policy.html">
+          Privacy Policy
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-terms-conditions.html">
+          Terms &amp; Conditions
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-timeline.html">
+          Timeline
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-faqs.html">
+          FAQs
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-billing-subscription.html">
+          Billing &amp; Subscription
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="not-authorize.html">
+          Not Authorized
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="coming-soon.html">
+          Comming Soon
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="under-maintenance.html">
+          Maintenance
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="error.html">
+          Error
+         </a>
+        </li>
+       </ul>
+      </li>
+      <!-- Components -->
+      <li class="pe-menu-title">
+       Components
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapseBaseUI" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseBaseUI">
+        <i class="ri-pencil-ruler-2-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         Base UI
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" data-simplebar="" id="collapseBaseUI" style="max-height: 550px;">
+        <li class="slide pe-nav-content1">
+         <a href="javascript:void(0)">
+          Base UI
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-accordions.html">
+          Accordions
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-alerts.html">
+          Alert
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-avatars.html">
+          Avatar
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-badges.html">
+          Badge
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-breadcrumbs.html">
+          Breadcrumb
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-buttons.html">
+          Buttons
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-button-group.html">
+          Button Group
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-card.html">
+          Cards
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-cookie.html">
+          Cookie
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-carousel.html">
+          Carousel
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-dropdowns.html">
+          Dropdown
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-images-figures.html">
+          Images &amp; Figures
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-links.html">
+          Links
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-list.html">
+          List Group
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-tabs.html">
+          Nav &amp; Tabs
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-pagination.html">
+          Pagination
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-popover.html">
+          Popovers
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-progress.html">
+          Progress
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-spinner.html">
+          Spinners
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-separator.html">
+          Separator
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-modal.html">
+          Modal
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-offcanvas.html">
+          Off Canvas
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-placeholders.html">
+          Placeholders
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-toast.html">
+          Toasts
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-tooltips.html">
+          Tooltips
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-typography.html">
+          Typography
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-utilities.html">
+          Utilities
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapseMore" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMore">
+        <i class="ri-color-filter-ai-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         More
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" id="collapseMore">
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseAdvancedUI" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseAdvancedUI">
+          <span class="pe-nav-sub-content">
+           Advanced UI
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseAdvancedUI">
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-block.html">
+            Block
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-countup.html">
+            Count Up
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-draggable-cards.html">
+            Draggable Cards
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-media-player.html">
+            Media Player
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-ratings.html">
+            Rating
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-ribbons.html">
+            Ribbons
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-scrollspy.html">
+            Scroll Spy
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-sortable-js.html">
+            Sortable JS
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-sweetalert2.html">
+            Sweet Alert
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-advance-swiper.html">
+            Swiper JS
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-tour.html">
+            Tour
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-treeview.html">
+            Tree View
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseForms" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseForms">
+          <span class="pe-nav-sub-content">
+           Forms
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseFroms">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Forms
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-elements.html">
+            Input
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-checkboxs-radios.html">
+            Checkbox &amp; Radios
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-input-group.html">
+            Inout Group
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-select.html">
+            Form Select
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-range.html">
+            Range Slider
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-input-spin.html">
+            Input Spin
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-input-masks.html">
+            Input Masks
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-file-uploads.html">
+            File Uploads
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-date-picker.html">
+            Date,Time Picker
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-floating-labels.html">
+            Floating Label
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-layout.html">
+            Form Layout
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-editor.html">
+            Editor
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-validation.html">
+            Form Validation
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-wizards.html">
+            Form Wizards
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-advanced.html">
+            Form Advanced
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseTables" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseTables">
+          <span class="pe-nav-sub-content">
+           Tables
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseTables">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Tables
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-tables-basic.html">
+            Basic Tables
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-tables-listjs.html">
+            List JS Table
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-tables-gridjs.html">
+            Grid JS Table
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-tables-datatables.html">
+            Datatables
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseCharts" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseCharts">
+          <span class="pe-nav-sub-content">
+           Charts
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseCharts">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Charts
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="chart-apex-line.html">
+            Apex Charts
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="chart-js-chart.html">
+            Chartjs Charts
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="echart-chart.html">
+            Echart Charts
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseIcons" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseIcons">
+          <span class="pe-nav-sub-content">
+           Icons
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseIcons">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Icons
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="icons-remix.html">
+            Remix Icons
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="icons-bootstrap.html">
+            Bootstrap Icons
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseMaps" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMaps">
+          <span class="pe-nav-sub-content">
+           Maps
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseMaps">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Maps
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="google-maps.html">
+            Google Maps
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="maps-leaflet.html">
+            Leaflet Maps
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="maps-vector.html">
+            Vector Maps
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseMenulevels" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenulevels">
+          <span class="pe-nav-sub-content">
+           Menu levels
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseMenuLavels">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Menu levels
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="#!">
+            Level 1.1
+           </a>
+          </li>
+          <li class="pe-slide-item pe-has-sub">
+           <a aria-controls="collapseMenuLavels2" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenuLavels2">
+            <span class="pe-nav-sub-content">
+             Level 1.2
+            </span>
+            <i class="ri-arrow-down-s-line pe-nav-arrow">
+            </i>
+           </a>
+           <ul class="pe-slide-menu collapse" id="collapseMenuLavels2">
+            <li class="slide pe-nav-content1">
+             <a href="javascript:void(0)">
+              Level 1.2
+             </a>
+            </li>
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="#!">
+              Level 2.1
+             </a>
+            </li>
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="#!">
+              Level 2.2
+             </a>
+            </li>
+            <li class="pe-slide-item pe-has-sub">
+             <a aria-controls="collapseMenuLavels3" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenuLavels3">
+              <span class="pe-nav-sub-content">
+               Level 2.3
+              </span>
+              <i class="ri-arrow-down-s-line pe-nav-arrow">
+              </i>
+             </a>
+             <ul class="pe-slide-menu collapse" id="collapseMenuLavels3">
+              <li class="slide pe-nav-content1">
+               <a href="javascript:void(0)">
+                Level 2.3
+               </a>
+              </li>
+              <li class="pe-slide-item">
+               <a class="pe-nav-link" href="#!">
+                Level 3.1
+               </a>
+              </li>
+              <li class="pe-slide-item">
+               <a class="pe-nav-link" href="#!">
+                Level 3.2
+               </a>
+              </li>
+             </ul>
+            </li>
+           </ul>
+          </li>
+         </ul>
+        </li>
+       </ul>
+      </li>
+     </ul>
+    </nav>
+   </aside>
+   <div class="sidebar-backdrop" id="sidebar-backdrop">
+   </div>
+   <main class="app-wrapper">
+    <div class="container-fluid">
+     <div class="main-breadcrumb d-flex align-items-center my-3 position-relative">
+      <h2 class="breadcrumb-title mb-0 flex-grow-1 fs-14">
+       FAQ's
+      </h2>
+      <div class="flex-shrink-0">
+       <nav aria-label="breadcrumb">
+        <ol class="breadcrumb justify-content-end mb-0">
+         <li class="breadcrumb-item">
+          <a href="javascript:void(0)">
+           Pages
+          </a>
+         </li>
+         <li aria-current="page" class="breadcrumb-item active">
+          FAQ's
+         </li>
+        </ol>
+       </nav>
+      </div>
+     </div>
+     <div class="row">
+      <div class="col-12 col-md-4 col-xl-3">
+       <div class="sticky-widgets">
+        <div class="card">
+         <div class="card-body">
+          <div class="form-icon">
+           <input class="form-control form-control-icon" id="inputExample26" placeholder="Search for ..." type="email"/>
+           <i class="bi bi-search">
+           </i>
+          </div>
+          <ul class="mt-4 faqs-menu-list list-unstyled" id="faqsMenu">
+           <li>
+            <a class="active" href="#gettingStartedFaqSection">
+             <i class="ri-rocket-line me-2">
+             </i>
+             Getting Started
+            </a>
+           </li>
+           <li>
+            <a href="#accountFaqSection">
+             <i class="ri-user-line me-2">
+             </i>
+             Account
+            </a>
+           </li>
+           <li>
+            <a href="#configurationFaqSection">
+             <i class="ri-settings-3-line me-2">
+             </i>
+             Configuration
+            </a>
+           </li>
+           <li>
+            <a href="#processesFaqSection">
+             <i class="ri-loop-right-line me-2">
+             </i>
+             Processes
+            </a>
+           </li>
+           <li>
+            <a href="#casesFaqSection">
+             <i class="ri-briefcase-line me-2">
+             </i>
+             Cases
+            </a>
+           </li>
+           <li>
+            <a href="#employeeFaqSection">
+             <i class="ri-team-line me-2">
+             </i>
+             Employee
+            </a>
+           </li>
+          </ul>
+          <img alt="FAQ vector" class="img-fluid h-320px w-100 object-fit-cover d-block d-md-none d-xl-block" src="assets/images/vector/faq.png"/>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-12 col-md-8 col-xl-9">
+       <div class="row">
+        <div class="col-12">
+         <div class="card">
+          <div class="card-body">
+           <div class="scrollspy-example-2 px-5 mx-n5" data-bs-offset="0" data-bs-spy="scroll" data-bs-target="#faqsMenu" data-simplebar="" style="max-height: 400px;">
+            <div id="gettingStartedFaqSection">
+             <h5 class="mb-3">
+              Getting Started:
+             </h5>
+             <div class="accordion accordion-border-box" id="gettingStartedFaq">
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="gettingStartedFaq1" aria-expanded="true" class="accordion-button collapsed" data-bs-target="#gettingStartedFaq1" data-bs-toggle="collapse" type="button">
+                 How do I sign up for an account?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#gettingStartedFaq" id="gettingStartedFaq1">
+                <div class="accordion-body">
+                 To sign up, visit the registration page, fill in your details such as name, email, and password, and click "Sign Up." You'll receive a confirmation email to verify your account.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="gettingStartedFaq2" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#gettingStartedFaq2" data-bs-toggle="collapse" type="button">
+                 What information is required to create an account?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#gettingStartedFaq" id="gettingStartedFaq2">
+                <div class="accordion-body">
+                 To create an account, you'll need to provide your full name, email address, and create a secure password. You may also need to verify your email address.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="gettingStartedFaq3" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#gettingStartedFaq3" data-bs-toggle="collapse" type="button">
+                 How do I activate my account?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#gettingStartedFaq" id="gettingStartedFaq3">
+                <div class="accordion-body">
+                 After signing up, you'll receive a confirmation email. Click on the verification link in that email to activate your account.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="gettingStartedFaq4" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#gettingStartedFaq4" data-bs-toggle="collapse" type="button">
+                 What should I do if I donât receive the confirmation email?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#gettingStartedFaq" id="gettingStartedFaq4">
+                <div class="accordion-body">
+                 Check your spam/junk folder. If you still don't receive the email, try resending the confirmation link from the login page or contact support.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="gettingStartedFaq5" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#gettingStartedFaq5" data-bs-toggle="collapse" type="button">
+                 Can I use social media to sign up?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#gettingStartedFaq" id="gettingStartedFaq5">
+                <div class="accordion-body">
+                 Yes, you can sign up using your Google or Facebook account by selecting the respective option during registration.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="gettingStartedFaq6" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#gettingStartedFaq6" data-bs-toggle="collapse" type="button">
+                 How do I get started once my account is activated?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#gettingStartedFaq" id="gettingStartedFaq6">
+                <div class="accordion-body">
+                 After logging in, youâll be directed to your dashboard, where you can start exploring the platform, set up your profile, and customize your preferences.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="gettingStartedFaq7" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#gettingStartedFaq7" data-bs-toggle="collapse" type="button">
+                 Is there a tutorial or guide for new users?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#gettingStartedFaq" id="gettingStartedFaq7">
+                <div class="accordion-body">
+                 Yes, once you log in, youâll be provided with an introductory tutorial that explains how to use the platform's key features.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="gettingStartedFaq8" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#gettingStartedFaq8" data-bs-toggle="collapse" type="button">
+                 How do I change my language or region settings?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#gettingStartedFaq" id="gettingStartedFaq8">
+                <div class="accordion-body">
+                 Go to your account settings, where you can change the language and region preferences under the "Preferences" tab.
+                </div>
+               </div>
+              </div>
+             </div>
+            </div>
+            <div class="mt-4" id="accountFaqSection">
+             <h5 class="mb-3">
+              Account:
+             </h5>
+             <div class="accordion accordion-border-box" id="accountFaq">
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="accountFaq1" aria-expanded="true" class="accordion-button collapsed" data-bs-target="#accountFaq1" data-bs-toggle="collapse" type="button">
+                 How can I reset my password?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#accountFaq" id="accountFaq1">
+                <div class="accordion-body">
+                 Go to the login page and click on "Forgot Password." Enter your registered email address, and weâll send you a link to reset your password.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="accountFaq2" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#accountFaq2" data-bs-toggle="collapse" type="button">
+                 How can I change my email address?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#accountFaq" id="accountFaq2">
+                <div class="accordion-body">
+                 To change your email, go to the account settings, enter your new email, and verify the change through a confirmation email sent to the new address.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="accountFaq3" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#accountFaq3" data-bs-toggle="collapse" type="button">
+                 Can I delete my account?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#accountFaq" id="accountFaq3">
+                <div class="accordion-body">
+                 Yes, you can request account deletion by contacting our support team. Once deleted, your data cannot be recovered.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="accountFaq4" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#accountFaq4" data-bs-toggle="collapse" type="button">
+                 How do I update my account information?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#accountFaq" id="accountFaq4">
+                <div class="accordion-body">
+                 To update your details, go to your profile page and click on "Edit Profile" to change your name, email, password, or other personal information.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="accountFaq5" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#accountFaq5" data-bs-toggle="collapse" type="button">
+                 How do I verify my email address?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#accountFaq" id="accountFaq5">
+                <div class="accordion-body">
+                 Youâll receive a verification email after registering. Click on the verification link to confirm your email address.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="accountFaq6" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#accountFaq6" data-bs-toggle="collapse" type="button">
+                 Can I have multiple accounts?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#accountFaq" id="accountFaq6">
+                <div class="accordion-body">
+                 We recommend using only one account per person. If you need multiple accounts, please contact support for assistance.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="accountFaq7" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#accountFaq7" data-bs-toggle="collapse" type="button">
+                 How do I deactivate my account temporarily?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#accountFaq" id="accountFaq7">
+                <div class="accordion-body">
+                 Temporarily deactivate your account by contacting customer support. We can help you suspend your account while keeping your data intact.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="accountFaq8" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#accountFaq8" data-bs-toggle="collapse" type="button">
+                 How can I link my account with other services?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#accountFaq" id="accountFaq8">
+                <div class="accordion-body">
+                 You can link your account to other services like Google or LinkedIn by going to the "Integrations" section in the settings.
+                </div>
+               </div>
+              </div>
+             </div>
+            </div>
+            <div class="mt-4" id="configurationFaqSection">
+             <h5 class="mb-3">
+              Configuration:
+             </h5>
+             <div class="accordion accordion-border-box" id="configurationFaq">
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="configurationFaq1" aria-expanded="true" class="accordion-button collapsed" data-bs-target="#configurationFaq1" data-bs-toggle="collapse" type="button">
+                 How do I configure system settings?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#configurationFaq" id="configurationFaq1">
+                <div class="accordion-body">
+                 Log in to your account, go to the "Settings" section, and adjust settings such as language, time zone, and privacy preferences according to your needs.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="configurationFaq2" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#configurationFaq2" data-bs-toggle="collapse" type="button">
+                 How do I change my display preferences?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#configurationFaq" id="configurationFaq2">
+                <div class="accordion-body">
+                 Under the "Display Settings" section, you can modify themes, fonts, layout, and other visual preferences for your account interface.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="configurationFaq3" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#configurationFaq3" data-bs-toggle="collapse" type="button">
+                 Can I integrate with other tools or systems?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#configurationFaq" id="configurationFaq3">
+                <div class="accordion-body">
+                 Yes, you can integrate with third-party tools such as CRM, email marketing, or project management systems. Go to "Integrations" in settings and follow the instructions.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="configurationFaq4" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#configurationFaq4" data-bs-toggle="collapse" type="button">
+                 How do I set up automatic data backups?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#configurationFaq" id="configurationFaq4">
+                <div class="accordion-body">
+                 To ensure your data is backed up regularly, go to "Backup Settings," enable the auto-backup option, and specify the frequency (daily, weekly, etc.).
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="configurationFaq5" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#configurationFaq5" data-bs-toggle="collapse" type="button">
+                 How do I set user roles and permissions?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#configurationFaq" id="configurationFaq5">
+                <div class="accordion-body">
+                 In the "Roles &amp; Permissions" section, create and assign different roles (e.g., Admin, Manager, User) with specific permissions to control access to various features.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="configurationFaq6" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#configurationFaq6" data-bs-toggle="collapse" type="button">
+                 Can I configure multiple workspaces?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#configurationFaq" id="configurationFaq6">
+                <div class="accordion-body">
+                 Yes, you can create multiple workspaces for different teams or projects by going to "Workspace Management" under settings and following the prompts.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="configurationFaq7" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#configurationFaq7" data-bs-toggle="collapse" type="button">
+                 How do I manage notifications for specific activities?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#configurationFaq" id="configurationFaq7">
+                <div class="accordion-body">
+                 In the "Notification Settings" area, you can configure which activities trigger notifications, such as task assignments, updates, or reminders.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="configurationFaq8" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#configurationFaq8" data-bs-toggle="collapse" type="button">
+                 How do I set up payment methods for subscriptions?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#configurationFaq" id="configurationFaq8">
+                <div class="accordion-body">
+                 Under the "Payment Settings" section, you can add or update your credit card, PayPal, or other payment methods for smooth subscription payments.
+                </div>
+               </div>
+              </div>
+             </div>
+            </div>
+            <div class="mt-4" id="processesFaqSection">
+             <h5 class="mb-3">
+              Processes:
+             </h5>
+             <div class="accordion accordion-border-box" id="processesFaq">
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="processesFaq1" aria-expanded="true" class="accordion-button collapsed" data-bs-target="#processesFaq1" data-bs-toggle="collapse" type="button">
+                 How do I create a new workflow?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#processesFaq" id="processesFaq1">
+                <div class="accordion-body">
+                 Go to the "Workflows" section, click "Create New Workflow," and define the steps, triggers, and conditions for your process.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="processesFaq2" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#processesFaq2" data-bs-toggle="collapse" type="button">
+                 How do I automate tasks in my process?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#processesFaq" id="processesFaq2">
+                <div class="accordion-body">
+                 In the "Automation" section, you can set up rules to trigger automatic actions, such as sending notifications, moving tasks, or updating statuses.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="processesFaq3" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#processesFaq3" data-bs-toggle="collapse" type="button">
+                 Can I track the progress of ongoing processes?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#processesFaq" id="processesFaq3">
+                <div class="accordion-body">
+                 Yes, the system provides a dashboard to track process completion, stages, and any pending actions for all ongoing workflows.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="processesFaq4" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#processesFaq4" data-bs-toggle="collapse" type="button">
+                 How do I update or modify a running process?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#processesFaq" id="processesFaq4">
+                <div class="accordion-body">
+                 Go to the "Process Management" area, select the active process, and make changes to the steps or conditions. Ensure to save your updates.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="processesFaq5" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#processesFaq5" data-bs-toggle="collapse" type="button">
+                 How do I handle process failures?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#processesFaq" id="processesFaq5">
+                <div class="accordion-body">
+                 If a process fails, the system will notify you. You can review the error logs and retry or adjust the process as needed to resolve the issue.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="processesFaq6" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#processesFaq6" data-bs-toggle="collapse" type="button">
+                 Can I set up approval processes for specific tasks?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#processesFaq" id="processesFaq6">
+                <div class="accordion-body">
+                 Yes, in the "Approval Workflow" section, you can create approval stages for tasks or documents that need review before proceeding.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="processesFaq7" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#processesFaq7" data-bs-toggle="collapse" type="button">
+                 How do I assign tasks within a process?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#processesFaq" id="processesFaq7">
+                <div class="accordion-body">
+                 You can assign tasks by selecting the "Assign" option in the process editor and choosing team members or roles responsible for each task.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="processesFaq8" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#processesFaq8" data-bs-toggle="collapse" type="button">
+                 How do I monitor the efficiency of my processes?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#processesFaq" id="processesFaq8">
+                <div class="accordion-body">
+                 Use the analytics tools available in the "Reports" section to track KPIs, completion rates, and bottlenecks within your processes.
+                </div>
+               </div>
+              </div>
+             </div>
+            </div>
+            <div class="mt-4" id="casesFaqSection">
+             <h5 class="mb-3">
+              Cases:
+             </h5>
+             <div class="accordion accordion-border-box" id="casesFaq">
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="casesFaq1" aria-expanded="true" class="accordion-button collapsed" data-bs-target="#casesFaq1" data-bs-toggle="collapse" type="button">
+                 How do I create a new case?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#casesFaq" id="casesFaq1">
+                <div class="accordion-body">
+                 To create a new case, go to the "Cases" section, click "New Case," and fill in the details such as case type, description, and priority.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="casesFaq2" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#casesFaq2" data-bs-toggle="collapse" type="button">
+                 How do I assign cases to team members?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#casesFaq" id="casesFaq2">
+                <div class="accordion-body">
+                 After creating a case, you can assign it to team members by selecting their names from the "Assign" dropdown menu within the case details.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="casesFaq3" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#casesFaq3" data-bs-toggle="collapse" type="button">
+                 How can I track the status of a case?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#casesFaq" id="casesFaq3">
+                <div class="accordion-body">
+                 Each case has a status field (e.g., Open, In Progress, Closed). You can update the status as the case progresses, and track it from your dashboard.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="casesFaq4" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#casesFaq4" data-bs-toggle="collapse" type="button">
+                 Can I link a case to a project or process?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#casesFaq" id="casesFaq4">
+                <div class="accordion-body">
+                 Yes, cases can be linked to specific projects or workflows. In the case details, select the related project or process from the "Link" option.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="casesFaq5" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#casesFaq5" data-bs-toggle="collapse" type="button">
+                 How do I resolve a case?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#casesFaq" id="casesFaq5">
+                <div class="accordion-body">
+                 Once the issue is resolved, change the case status to "Closed" and add any final notes or solutions to the case details before completing it.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="casesFaq6" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#casesFaq6" data-bs-toggle="collapse" type="button">
+                 How do I escalate a case?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#casesFaq" id="casesFaq6">
+                <div class="accordion-body">
+                 If a case requires immediate attention, you can escalate it by changing its priority level and notifying a manager or senior team member for action.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="casesFaq7" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#casesFaq7" data-bs-toggle="collapse" type="button">
+                 Can I add documents or attachments to a case?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#casesFaq" id="casesFaq7">
+                <div class="accordion-body">
+                 Yes, you can attach relevant documents or files to a case by selecting the "Attach File" option within the case interface.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="casesFaq8" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#casesFaq8" data-bs-toggle="collapse" type="button">
+                 How do I generate a report for a case?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#casesFaq" id="casesFaq8">
+                <div class="accordion-body">
+                 Go to the "Reports" section, select the "Case Report," and filter based on case types, status, or date range to generate detailed case reports.
+                </div>
+               </div>
+              </div>
+             </div>
+            </div>
+            <div class="mt-4" id="employeeFaqSection">
+             <h5 class="mb-3">
+              Employee:
+             </h5>
+             <div class="accordion accordion-border-box" id="employeeFaq">
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="employeeFaq1" aria-expanded="true" class="accordion-button collapsed" data-bs-target="#employeeFaq1" data-bs-toggle="collapse" type="button">
+                 How do I add a new employee to the system?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#employeeFaq" id="employeeFaq1">
+                <div class="accordion-body">
+                 Go to the "Employee Management" section, click "Add Employee," and fill in the necessary details such as name, job title, and contact information.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="employeeFaq2" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#employeeFaq2" data-bs-toggle="collapse" type="button">
+                 Can I assign roles and permissions to employees?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#employeeFaq" id="employeeFaq2">
+                <div class="accordion-body">
+                 Yes, you can assign specific roles and permissions from the "Roles &amp; Permissions" section, adjusting access levels for each employee.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="employeeFaq3" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#employeeFaq3" data-bs-toggle="collapse" type="button">
+                 How can I view employee performance reports?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#employeeFaq" id="employeeFaq3">
+                <div class="accordion-body">
+                 Performance reports are available under the "Employee Reports" section, where you can filter by date, department, or specific performance metrics.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="employeeFaq4" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#employeeFaq4" data-bs-toggle="collapse" type="button">
+                 How do I update an employee's information?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#employeeFaq" id="employeeFaq4">
+                <div class="accordion-body">
+                 Go to the "Employee Management" section, select the employee whose details you wish to edit, and update their personal or professional information.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="employeeFaq5" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#employeeFaq5" data-bs-toggle="collapse" type="button">
+                 How do I track employee attendance?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#employeeFaq" id="employeeFaq5">
+                <div class="accordion-body">
+                 You can track attendance in the "Time &amp; Attendance" section, where you can view clock-in/out times, leave requests, and overtime hours.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="employeeFaq6" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#employeeFaq6" data-bs-toggle="collapse" type="button">
+                 How do I onboard a new employee?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#employeeFaq" id="employeeFaq6">
+                <div class="accordion-body">
+                 For onboarding, go to the "Onboarding" section, assign the necessary training materials, and monitor their progress through tasks and evaluations.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="employeeFaq7" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#employeeFaq7" data-bs-toggle="collapse" type="button">
+                 Can I create employee schedules?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#employeeFaq" id="employeeFaq7">
+                <div class="accordion-body">
+                 Yes, you can create work schedules for employees in the "Scheduling" section, assigning shifts and hours for each employee.
+                </div>
+               </div>
+              </div>
+              <div class="accordion-item">
+               <h2 class="accordion-header">
+                <button aria-controls="employeeFaq8" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#employeeFaq8" data-bs-toggle="collapse" type="button">
+                 How can I terminate or deactivate an employeeâs account?
+                </button>
+               </h2>
+               <div class="accordion-collapse collapse" data-bs-parent="#employeeFaq" id="employeeFaq8">
+                <div class="accordion-body">
+                 To deactivate an employee, go to "Employee Management," select the employee, and choose the option to terminate or deactivate their account.
+                </div>
+               </div>
+              </div>
+             </div>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="col-xl-8">
+         <div class="card">
+          <div class="card-body">
+           <h6 class="mb-3">
+            Browse Help Categories
+           </h6>
+           <div class="row g-4">
+            <div class="col-xl-6">
+             <div class="d-flex flex-wrap flex-md-nowrap align-items-start gap-3 p-4 border border-dashed rounded">
+              <div class="d-flex justify-content-center align-items-center flex-shrink-0 text-muted border border-solid h-36px w-36px rounded">
+               <i class="bi bi-person-circle">
+               </i>
+              </div>
+              <div>
+               <h6 class="mb-1">
+                Account Management
+               </h6>
+               <p class="text-muted mb-0 text-truncate-2">
+                Create, manage, and secure your account easily.
+               </p>
+              </div>
+             </div>
+            </div>
+            <div class="col-xl-6">
+             <div class="d-flex flex-wrap flex-md-nowrap align-items-start gap-3 p-4 border border-dashed rounded">
+              <div class="d-flex justify-content-center align-items-center flex-shrink-0 text-muted border border-solid h-36px w-36px rounded">
+               <i class="bi bi-gear">
+               </i>
+              </div>
+              <div>
+               <h6 class="mb-1">
+                Settings &amp; Preferences
+               </h6>
+               <p class="text-muted mb-0 text-truncate-2">
+                Customize your experience and app behavior.
+               </p>
+              </div>
+             </div>
+            </div>
+            <div class="col-xl-6">
+             <div class="d-flex flex-wrap flex-md-nowrap align-items-start gap-3 p-4 border border-dashed rounded">
+              <div class="d-flex justify-content-center align-items-center flex-shrink-0 text-muted border border-solid h-36px w-36px rounded">
+               <i class="bi bi-shield-check">
+               </i>
+              </div>
+              <div>
+               <h6 class="mb-1">
+                Privacy &amp; Security
+               </h6>
+               <p class="text-muted mb-0 text-truncate-2">
+                Understand how we keep your data safe account.
+               </p>
+              </div>
+             </div>
+            </div>
+            <div class="col-xl-6">
+             <div class="d-flex flex-wrap flex-md-nowrap align-items-start gap-3 p-4 border border-dashed rounded">
+              <div class="d-flex justify-content-center align-items-center flex-shrink-0 text-muted border border-solid h-36px w-36px rounded">
+               <i class="bi bi-people">
+               </i>
+              </div>
+              <div>
+               <h6 class="mb-1">
+                Team &amp; Collaboration
+               </h6>
+               <p class="text-muted mb-0 text-truncate-2">
+                Manage users, permissions, assign access level and groups.
+               </p>
+              </div>
+             </div>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="col-xl-4">
+         <div class="card bg-primary-subtle">
+          <div class="card-body">
+           <div class="avatar-lg fs-18 avatar-item text-primary bg-primary border-0 bg-opacity-20">
+            <i class="bi bi-headset">
+            </i>
+           </div>
+           <h5 class="mt-4 mb-1">
+            Still need support?
+           </h5>
+           <p class="text-muted">
+            Reach out to us anytime for assistance, we're here to help!
+           </p>
+           <div class="support-widgets-link mt-4">
+            <a class="d-block text-decoration-none mb-2" href="mailto:support@StarCode.com">
+             <i class="bi bi-envelope me-1">
+             </i>
+             support@StarCode.com
+            </a>
+            <a class="d-block text-decoration-none" href="tel:+141598745621">
+             <i class="bi bi-telephone me-1">
+             </i>
+             +(415) 9874 5621
+            </a>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+     </div>
+     <!--End row-->
+    </div>
+    <!--End container-fluid-->
+   </main>
+   <!--End app-wrapper-->
+   <div aria-labelledby="offcanvasRightLabel" class="offcanvas offcanvas-end border-0 data-theme-colors layout-customizer" id="offcanvasRight" tabindex="-1">
+    <div class="flex-wrap align-items-center bg-primary bg-gradient p-5 offcanvas-header">
+     <p class="m-0 text-white fw-semibold fs-16" id="offcanvasRightLabel">
+      Theme Customization
+     </p>
+     <button aria-label="Close" class="btn-close btn-close-white ms-auto" data-bs-dismiss="offcanvas" type="button">
+     </button>
+    </div>
+    <div class="offcanvas-body p-0">
+     <div class="h-100" data-simplebar="">
+      <div class="p-6">
+       <h6 class="mb-5 fw-semibold">
+        Layout:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="customizer-layout01" name="data-layout" type="radio" value="vertical"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="customizer-layout01">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Vertical
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="customizer-layout02" name="data-layout" type="radio" value="horizontal"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="customizer-layout02">
+           <span class="d-flex h-100 flex-column">
+            <span class="bg-light-subtle d-flex py-1 px-3 gap-1 align-items-center">
+             <span class="d-block p-1 bg-light rounded me-1">
+             </span>
+             <span class="d-block p-1 pb-0 px-2 bg-light ms-auto">
+             </span>
+             <span class="d-block p-1 pb-0 px-2 bg-light">
+             </span>
+            </span>
+            <span class="bg-light-subtle d-flex gap-1 pt-1 pb-4 px-3 border-primary-subtle border-top">
+             <span class="d-block p-1 pb-0 px-2 bg-light">
+             </span>
+             <span class="d-block p-1 pb-0 px-2 bg-light">
+             </span>
+             <span class="d-block p-1 pb-0 px-2 bg-light">
+             </span>
+            </span>
+            <span class="d-block h-100 bg-primary-subtle mx-3 mb-2 mt-n3 rounded-2">
+            </span>
+            <span class="bg-light-subtle d-block p-1 mt-auto">
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Horizontal
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="customizer-layout03" name="data-layout" type="radio" value="semibox"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="customizer-layout03">
+           <span class="d-flex gap-1 h-100 p-1">
+            <span class="flex-shrink-0 mb-3">
+             <span class="d-block p-1 px-1 bg-light rounded mb-1 mx-1">
+             </span>
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle my-2 mx-1 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Semi Box
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <h6 class="my-5 fw-semibold">
+        Content Width:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="defaultContent" name="data-content-width" type="radio" value="default"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="defaultContent">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Default
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="boxLayout" name="data-content-width" type="radio" value="box"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="boxLayout">
+           <span class="d-flex h-100 px-3">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-2 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Box
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <h6 class="my-5 fw-semibold">
+        Layout Direction:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="ltrMode" name="dir" type="radio" value="ltr"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="ltrMode">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0 order-1">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          LTR
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="rtlMode" name="dir" type="radio" value="rtl"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="rtlMode">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          RTL
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <h6 class="my-5 fw-semibold">
+        Layout Mode:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div>
+          <input checked="" class="form-check-input" id="layout-light" name="data-bs-theme" type="radio" value="light"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="layout-light">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Light
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="layout-dark" name="data-bs-theme" type="radio" value="dark"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2 bg-dark" for="layout-dark">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-white bg-opacity-10 d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-white bg-opacity-10 rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-white bg-opacity-10">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-white bg-opacity-10">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-white bg-opacity-10">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-white bg-opacity-10 d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-light bg-opacity-10 m-3 rounded-2">
+              </span>
+              <span class="bg-white bg-opacity-10 d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Dark
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="automode" name="data-bs-theme" type="radio" value="auto"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="automode">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          System
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <h6 class="my-5 fw-semibold">
+        Sidebar Size:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="sidebar-default" name="data-sidebar" type="radio" value="default"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-default">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Default
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="sidebar-medium" name="data-sidebar" type="radio" value="medium"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-medium">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Medium
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="sidebar-icon" name="data-sidebar" type="radio" value="icon"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-icon">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-1">
+              <span class="d-block p-1 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Icon
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="sidebar-icon-hover" name="data-sidebar" type="radio" value="icon-hover"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-icon-hover">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-1">
+              <span class="d-block p-1 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Icon hover
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <h6 class="my-5 fw-semibold">
+        Sidebar Color:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="sidebar-light" name="data-sidebar-color" type="radio" value="light"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-light">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Light
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="sidebar-dark" name="data-sidebar-color" type="radio" value="dark"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-dark">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-primary d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light-subtle opacity-25 rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light-subtle opacity-25">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light-subtle opacity-25">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light-subtle opacity-25">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Dark
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <div class="my-5" id="sidebar-color">
+        <h6 class="mb-0 fw-semibold">
+         Primary Color
+        </h6>
+        <p class="text-muted">
+         Choose a color of Primary.
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+         <div class="form-check sidebar-setting card-radio">
+          <input checked="" class="form-check-input" id="themeColor-01" name="data-theme-colors" type="radio" value="default"/>
+          <label class="form-check-label avatar-md rounded" for="themeColor-01">
+          </label>
+         </div>
+         <div class="form-check sidebar-setting card-radio">
+          <input class="form-check-input" id="themeColor-02" name="data-theme-colors" type="radio" value="cyan"/>
+          <label class="form-check-label avatar-md rounded" for="themeColor-02">
+          </label>
+         </div>
+         <div class="form-check sidebar-setting card-radio">
+          <input class="form-check-input" id="themeColor-03" name="data-theme-colors" type="radio" value="blue"/>
+          <label class="form-check-label avatar-md rounded" for="themeColor-03">
+          </label>
+         </div>
+         <div class="form-check sidebar-setting card-radio">
+          <input class="form-check-input" id="themeColor-04" name="data-theme-colors" type="radio" value="purple"/>
+          <label class="form-check-label avatar-md rounded" for="themeColor-04">
+          </label>
+         </div>
+        </div>
+       </div>
+       <div class="flex items-center justify-end gap-2 modal-footer pt-6 border-top">
+        <button class="btn btn-light" id="resetBtn" type="button">
+         <i class="ri-reset-right-line">
+         </i>
+         Reset Layouts
+        </button>
+        <button class="btn btn-danger" type="button">
+         <i class="ri-shopping-bag-3-line">
+         </i>
+         Buy Now
+        </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+   <!-- Begin scroll top -->
+   <div class="progress-wrap d-flex align-items-center justify-content-center cursor-pointer h-40px w-40px position-fixed" id="progress-scroll">
+    <svg class="progress-circle w-100 h-100 position-absolute" viewbox="0 0 100 100">
+     <circle class="progress" cx="50" cy="50" r="45">
+     </circle>
+    </svg>
+    <i class="ri-arrow-up-line fs-16 z-1 position-relative text-primary">
+    </i>
+   </div>
+   <!-- END scroll top -->
+   <!-- Begin Footer -->
+   <footer class="footer">
+    <div class="container-fluid">
+     <div class="d-flex justify-content-between align-items-center gap-2">
+      <script>
+       document.write(new Date().getFullYear())
+      </script>
+      Copyright© StarCode
+      <div class="text-sm-end d-none d-sm-block">
+       Design &amp; Custom by StarCode
+      </div>
+     </div>
+    </div>
+   </footer>
+   <!-- END Footer -->
+  </div>
+  <!-- End Begin page -->
+  <!-- JAVASCRIPT -->
+  <script src="assets/libs/swiper/swiper-bundle.min.js">
+  </script>
+  <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js">
+  </script>
+  <script src="assets/libs/simplebar/simplebar.min.js">
+  </script>
+  <script src="assets/js/scroll-top.init.js">
+  </script>
+  <!-- App js -->
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/layout-setup.js"></script>
+ 
+
+
+</body>
+</html>

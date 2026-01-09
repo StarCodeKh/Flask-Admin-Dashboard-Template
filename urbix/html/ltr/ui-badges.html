@@ -1,0 +1,4184 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <title>
+   UI Badges | StarCode &amp; Dashboards Template
+  </title>
+  <meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport"/>
+  <meta content="Admin &amp; Dashboards Template" name="description">
+   <meta content="Codebucks" name="author"/>
+   <!-- layout setup -->
+   <script src="assets/js/layout-setup.js" type="module">
+   </script>
+   <!-- App favicon -->
+   <link href="assets/images/favicon.png" rel="shortcut icon"/>
+   <link href="assets/libs/prismjs/themes/prism-coy.min.css" rel="stylesheet"/>
+   <!-- Simplebar Css -->
+   <link href="assets/libs/simplebar/simplebar.min.css" rel="stylesheet"/>
+   <!-- Swiper Css -->
+   <link href="assets/libs/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+   <!-- Nouislider Css -->
+   <link href="assets/libs/nouislider/nouislider.min.css" rel="stylesheet"/>
+   <!-- Bootstrap Css -->
+   <link href="assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet" type="text/css"/>
+   <!--icons css-->
+   <link href="assets/css/icons.min.css" rel="stylesheet" type="text/css"/>
+   <!-- App Css-->
+   <link href="assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css"/>
+  </meta>
+ </head>
+ <body>
+  <!-- begin::App -->
+  <div id="layout-wrapper">
+   <!-- Begin Header -->
+   <header class="app-header" id="appHeader">
+    <div class="container-fluid w-100">
+     <div class="d-flex justify-content-between align-items-center">
+      <div class="d-inline-flex align-items-center gap-2">
+       <a class="align-items-end logo-main d-none me-5" href="index.html">
+        <img alt="Dark Logo" class="logo-dark" height="35" src="assets/images/logo-md.png" width="34"/>
+        <h3 class="text-body-emphasis fw-bolder mb-0 ms-1">
+         StarCode
+        </h3>
+       </a>
+       <button aria-label="Toggle Sidebar" class="vertical-toggle btn header-btn" id="toggleSidebar" type="button">
+        <i class="bi bi-arrow-bar-left header-icon">
+        </i>
+       </button>
+       <button aria-label="Toggle Menu" class="horizontal-toggle btn header-btn d-none" id="toggleHorizontal" type="button">
+        <i class="ri-menu-2-line header-icon">
+        </i>
+       </button>
+       <!-- Search Bar -->
+       <div class="form-icon right d-none d-md-block" data-bs-target="#searchModal" data-bs-toggle="modal">
+        <input class="form-control form-control-icon bg-transparent rounded-pill min-w-300px" id="Search" placeholder="Search" required="" type="text"/>
+        <div class="search-btn">
+         <div>
+          <i class="ri-search-line text-muted fs-16">
+          </i>
+         </div>
+         <div>
+          <span class="badge bg-light-subtle text-muted">
+           CTRL D
+          </span>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="flex-shrink-0 d-flex align-items-center gap-4">
+       <div class="d-flex gap-2 align-items-center">
+        <div class="dropdown pe-dropdown-mega d-none d-md-block">
+         <button aria-expanded="false" aria-label="Notifications" class="btn header-btn" data-bs-toggle="dropdown" type="button">
+          <i class="bi bi-bell">
+          </i>
+          <div class="icon-dot">
+          </div>
+         </button>
+         <div class="dropdown-menu dropdown-mega-md header-dropdown-menu pe-noti-dropdown-menu p-0">
+          <div class="p-3 border-bottom">
+           <h6 class="d-flex align-items-center mb-0">
+            Notification
+            <span class="badge bg-success-subtle text-success ms-auto">
+             4 Unread
+            </span>
+           </h6>
+          </div>
+          <div>
+           <div class="noti-item">
+            <div class="avatar-md d-flex align-items-center justify-content-center bg-success-subtle text-success fs-16">
+             <i class="bi bi-bag-check-fill">
+             </i>
+            </div>
+            <div class="flex-grow-1">
+             <a class="text-decoration-none stretched-link" href="#!">
+              <h6 class="mb-1 fw-semibold">
+               Item Back in Stock
+              </h6>
+             </a>
+             <p class="text-muted mb-2 fs-12 mb-2">
+              Today, 02:45 PM
+             </p>
+             <div class="p-2 bg-body-tertiary bg-opacity-50 rounded">
+              <p class="mb-0 lh-base fs-13">
+               Good news! The item you wanted is back in stock. Grab it before itâs gone again!
+              </p>
+             </div>
+            </div>
+            <a class="position-absolute top-0 end-0 mt-2 me-3 fs-18 link link-danger z-1" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+           <div class="noti-item">
+            <img alt="Avatar Iamge" class="avatar-md" src="assets/images/avatar/avatar-8.jpg"/>
+            <div>
+             <a class="stretched-link" href="#!">
+              <h6 class="mb-1 text-muted">
+               <strong class="fw-semibold text-body">
+                Donald
+               </strong>
+               <i class="ri-heart-3-fill text-danger ms-1">
+               </i>
+              </h6>
+             </a>
+             <p class="text-muted mb-0 fs-12 mb-2">
+              Friday, 11:29 PM
+             </p>
+            </div>
+            <a class="position-absolute top-10 end-0 fs-18 z-1 link link-danger me-3" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+           <div class="noti-item">
+            <div class="avatar-md d-flex align-items-center justify-content-center bg-danger-subtle text-danger fs-16">
+             <i class="bi bi-fire">
+             </i>
+            </div>
+            <div>
+             <a class="stretched-link" href="#!">
+              <h6 class="mb-2">
+               Birthday Reminder
+              </h6>
+             </a>
+             <p class="text-muted mb-2 fs-12 mb-2">
+              Tuesday, 02:45 PM
+             </p>
+             <div class="p-2 bg-body-tertiary bg-opacity-50 rounded">
+              <p class="mb-0 lh-base fs-13">
+               Donât forget! Itâs Emily birthday tomorrow. Send them a message!
+              </p>
+             </div>
+            </div>
+            <a class="position-absolute top-10 end-0 fs-18 z-1 link link-danger me-3" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+           <div class="noti-item">
+            <img alt="Avatar Image" class="avatar-md" src="assets/images/avatar/avatar-5.jpg"/>
+            <div>
+             <a class="stretched-link" href="#!">
+              <h6 class="mb-1 text-muted">
+               <strong class="fw-semibold text-body">
+                Richard
+               </strong>
+               <i class="bi bi-person-plus-fill text-primary fs-16 ms-1">
+               </i>
+              </h6>
+             </a>
+             <p class="text-muted mb-0 fs-12">
+              Monday, 07:14 AM
+             </p>
+            </div>
+            <a class="position-absolute top-10 end-0 fs-18 z-1 link link-danger me-3" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+           <div class="noti-item">
+            <img alt="Avatar Image" class="avatar-md" src="assets/images/avatar/avatar-4.jpg"/>
+            <div>
+             <a class="stretched-link" href="#!">
+              <h6 class="mb-2">
+               Olivia
+               <strong class="fw-normal text-muted fs-13">
+                liked your recent post
+               </strong>
+              </h6>
+             </a>
+             <p class="text-muted mb-0 fs-12">
+              Thursday 3:20 PM
+             </p>
+            </div>
+            <a class="position-absolute top-10 end-0 fs-18 z-1 link link-danger me-3" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+           <div class="noti-item">
+            <img alt="Avatar Image" class="avatar-md" src="assets/images/avatar/avatar-1.jpg"/>
+            <div>
+             <a class="stretched-link" href="#!">
+              <h6 class="mb-2 text-body">
+               Mia
+               <strong class="fw-normal text-muted fs-13">
+                shared a file in Marketing Campaign
+               </strong>
+              </h6>
+             </a>
+             <p class="text-muted mb-3 fs-12">
+              Thursday 3:20 PM
+             </p>
+             <div class="d-flex align-items-center gap-2 p-2 position-relative z-1 border rounded">
+              <div class="avatar-md d-flex align-items-center rounded justify-content-center flex-shrink-0 bg-danger-subtle text-danger">
+               <i class="bi bi-file-pdf">
+               </i>
+              </div>
+              <div class="flex-grow-1">
+               <a href="#!">
+                <h6 class="mb-2">
+                 Campaign_Strategy.mp4
+                </h6>
+               </a>
+               <p class="mb-0 text-muted fs-12">
+                MP4 | 14 MB
+               </p>
+              </div>
+             </div>
+            </div>
+            <a class="position-absolute top-10 end-0 fs-18 z-1 link link-danger me-3" href="#!">
+             <i class="bi bi-x">
+             </i>
+            </a>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="dropdown pe-dropdown-mega d-none d-md-block">
+         <button aria-expanded="false" aria-label="Messages" class="btn btn-icon header-btn" data-bs-toggle="dropdown" type="button">
+          <i class="bi bi-cart position-relative">
+          </i>
+          <div class="icon-dot">
+          </div>
+         </button>
+         <ul class="dropdown-menu dropdown-mega-md header-dropdown-menu p-0">
+          <div class="card mb-0">
+           <div class="p-5 border-bottom d-flex justify-content-between align-items-center">
+            <h5 class="card-title">
+             Cart Items
+            </h5>
+            <span class="badge text-primary bg-primary-subtle">
+             3
+            </span>
+           </div>
+           <ul class="list-unstyled list-none mb-0 p-4" id="header-cart-items-scroll">
+            <li class="cart-item">
+             <div class="d-flex items-start cart-dropdown-item">
+              <img alt="img" class="avatar-lg me-4 p-1 rounded border" src="assets/images/product/img-02.png"/>
+              <div class="flex-grow-1">
+               <div>
+                <h6>
+                 <a class="text-reset" href="apps-ecommerce-products-details.html">
+                  Stop Watch
+                 </a>
+                </h6>
+                <p class="mb-0 fs-12 text-muted">
+                 Quantity:
+                 <span>
+                  2 x $159
+                 </span>
+                </p>
+               </div>
+              </div>
+              <div class="d-flex align-items-center px-2">
+               <h6 class="m-0 fw-normal">
+                $
+                <span class="cart-item-price">
+                 318
+                </span>
+               </h6>
+              </div>
+              <div class="ps-2 d-flex">
+               <button class="btn btn-sm" type="button">
+                <i class="ri-close-fill fs-16">
+                </i>
+               </button>
+              </div>
+             </div>
+            </li>
+            <li class="cart-item">
+             <div class="d-flex items-start cart-dropdown-item">
+              <img alt="img" class="avatar-lg me-4 p-1 rounded border" src="assets/images/product/img-03.png"/>
+              <div class="flex-grow-1">
+               <div>
+                <h6>
+                 <a class="text-reset" href="apps-ecommerce-products-details.html">
+                  Jeens Shoes
+                 </a>
+                </h6>
+                <p class="mb-0 fs-12 text-muted">
+                 Quantity:
+                 <span>
+                  1 x $399
+                 </span>
+                </p>
+               </div>
+              </div>
+              <div class="d-flex align-items-center px-2">
+               <h6 class="m-0 fw-normal">
+                $
+                <span class="cart-item-price">
+                 399
+                </span>
+               </h6>
+              </div>
+              <div class="ps-2 d-flex">
+               <button class="btn btn-sm" type="button">
+                <i class="ri-close-fill fs-16">
+                </i>
+               </button>
+              </div>
+             </div>
+            </li>
+            <li class="cart-item">
+             <div class="d-flex items-start cart-dropdown-item">
+              <img alt="img" class="avatar-lg me-4 p-1 rounded border" src="assets/images/product/img-04.png"/>
+              <div class="flex-grow-1">
+               <div>
+                <h6>
+                 <a class="text-reset" href="apps-ecommerce-products-details.html">
+                  Solder Less T-shirt
+                 </a>
+                </h6>
+                <p class="mb-0 fs-12 text-muted">
+                 Quantity:
+                 <span>
+                  3 x $259
+                 </span>
+                </p>
+               </div>
+              </div>
+              <div class="d-flex align-items-center px-2">
+               <h6 class="m-0 fw-normal">
+                $
+                <span class="cart-item-price">
+                 777
+                </span>
+               </h6>
+              </div>
+              <div class="ps-2 d-flex">
+               <button class="btn btn-sm" type="button">
+                <i class="ri-close-fill fs-16">
+                </i>
+               </button>
+              </div>
+             </div>
+            </li>
+           </ul>
+           <div class="px-5 py-4 bg-light-subtle d-flex justify-content-between align-items-center">
+            <h6 class="mb-0">
+             Order Total:
+            </h6>
+            <span class="fw-semibold">
+             $1494.00
+            </span>
+           </div>
+           <div class="p-5 d-flex justify-content-end gap-3">
+            <a href="apps-ecommerce-cart.html">
+             <button class="btn btn-light" type="button">
+              View Cart
+             </button>
+            </a>
+            <a class="btn btn-primary view-checkout" href="apps-ecommerce-checkout.html">
+             Checkout
+            </a>
+           </div>
+          </div>
+         </ul>
+        </div>
+        <button class="btn header-btn d-block d-md-none" data-bs-target="#searchModal" data-bs-toggle="modal" type="button">
+         <i class="ri-search-line">
+         </i>
+        </button>
+        <button aria-controls="offcanvasRight" aria-label="Settings" class="btn header-btn d-none d-md-block" data-bs-target="#offcanvasRight" data-bs-toggle="offcanvas" type="button">
+         <i class="bi bi-gear">
+         </i>
+        </button>
+       </div>
+       <div class="dark-mode-btn" id="toggleMode">
+        <button aria-label="Switch to light mode" class="btn header-btn active" id="lightModeBtn" type="button">
+         <i class="bi bi-brightness-high">
+         </i>
+        </button>
+        <button aria-label="Switch to Dark mode" class="btn header-btn" id="darkModeBtn" type="button">
+         <i class="bi bi-moon-stars">
+         </i>
+        </button>
+       </div>
+       <div class="dropdown pe-dropdown-mega d-none d-md-block">
+        <button aria-expanded="false" class="header-profile-btn btn gap-1 text-start" data-bs-toggle="dropdown" type="button">
+         <div class="d-none d-xl-block pe-2">
+          <span class="d-block mb-0 fs-12 fw-semibold">
+           StarCode
+          </span>
+          <span class="d-block mb-0 fs-10 text-muted">
+           starcodekh@gmail.com
+          </span>
+         </div>
+         <span class="header-btn btn position-relative">
+          <img alt="Avatar Image" class="img-fluid rounded-circle" src="assets/images/avatar/avatar-3.jpg"/>
+         </span>
+        </button>
+        <div class="dropdown-menu dropdown-mega-sm header-dropdown-menu p-3">
+         <div class="border-bottom pb-2 mb-2 d-flex align-items-center gap-2">
+          <img alt="Avatar Image" class="avatar-md" src="assets/images/avatar/avatar-3.jpg"/>
+          <div>
+           <a href="javascript:void(0)">
+            <h6 class="mb-0 lh-base">
+             StarCode
+            </h6>
+           </a>
+           <p class="mb-0 fs-13 text-muted">
+            starcodekh@gmail.com
+           </p>
+          </div>
+         </div>
+         <ul class="list-unstyled mb-1 border-bottom pb-1">
+          <li>
+           <a class="dropdown-item" href="pages-profile.html">
+            <i class="bi bi-person me-2">
+            </i>
+            View Profile
+           </a>
+          </li>
+          <li>
+           <a class="dropdown-item" href="pages-profile.html">
+            <i class="bi bi-gear me-2">
+            </i>
+            Settings
+           </a>
+          </li>
+          <li>
+           <a class="dropdown-item" href="pages-billing-subscription.html">
+            <i class="bi bi-award me-2">
+            </i>
+            Subscription
+           </a>
+          </li>
+         </ul>
+         <ul class="list-unstyled mb-1 border-bottom pb-1">
+          <li>
+           <a class="dropdown-item" href="javascript:void(0)">
+            <i class="bi bi-clock me-2">
+            </i>
+            ChangLog
+           </a>
+          </li>
+          <li>
+           <a class="dropdown-item" href="pages-pricing.html">
+            <i class="bi bi-currency-dollar">
+            </i>
+            Pricing
+           </a>
+          </li>
+          <li>
+           <a class="dropdown-item" href="javascript:void(0)">
+            <i class="bi bi-headset me-2">
+            </i>
+            Support
+           </a>
+          </li>
+         </ul>
+         <ul class="list-unstyled mb-0">
+          <li>
+           <a class="dropdown-item" href="auth-signout.html">
+            <i class="bi bi-box-arrow-right me-2">
+            </i>
+            Sign Out
+           </a>
+          </li>
+         </ul>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </header>
+   <!-- END Header -->
+   <!-- Search Modal -->
+   <div aria-hidden="true" aria-labelledby="searchModalLabel" class="modal fade search-modal" data-bs-backdrop="static" data-bs-keyboard="false" id="searchModal" tabindex="-1">
+    <div class="modal-dialog">
+     <div class="modal-content">
+      <div class="modal-header d-block">
+       <div class="form-icon">
+        <input class="form-control form-control-icon" id="searchInputInModal" placeholder="Search" required="" type="text"/>
+        <div class="search-btn w-44px">
+         <i class="ri-search-line text-muted fs-16">
+         </i>
+        </div>
+        <button aria-label="Close" class="btn-close position-absolute end-0 top-50 translate-middle-y d-inline-block m-0" data-bs-dismiss="modal" type="button">
+        </button>
+       </div>
+      </div>
+      <div class="modal-body" data-simplebar="" id="list-items">
+       <ul class="list-unstyled mb-0" id="searchList">
+       </ul>
+      </div>
+     </div>
+    </div>
+   </div>
+   <aside class="pe-app-sidebar" id="sidebar">
+    <div class="pe-app-sidebar-logo px-6 d-flex align-items-center position-relative">
+     <!--begin::Brand Image-->
+     <a class="d-flex align-items-end logo-main" href="index.html">
+      <img alt="Dark Logo" class="logo-dark" height="35" src="assets/images/logo-md.png" width="34"/>
+      <img alt="Light Logo" class="logo-light" height="35" src="assets/images/logo-md-light.png" width="34"/>
+      <h3 class="text-body-emphasis fw-bolder mb-0 ms-1">
+       StarCode
+      </h3>
+     </a>
+     <button class="btn btn-sm p-0 fs-16 text-body-emphasis ms-auto float-end d-none icon-hover-btn d-none" id="sidebarDefaultArrow" type="button">
+      <i class="ri-arrow-right-line fs-5">
+      </i>
+     </button>
+     <!--end::Brand Image-->
+    </div>
+    <nav class="pe-app-sidebar-menu nav nav-pills" data-simplebar="" id="sidebar-simplebar">
+     <div class="d-flex align-items-start flex-column w-100">
+      <ul class="pe-main-menu list-unstyled">
+       <!-- Main Menu -->
+       <li class="pe-menu-title">
+        Main
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseDashboards" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseDashboards">
+         <i class="ri-dashboard-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Dashboards
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseDashboards">
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="index.html">
+           E-Commerece
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="dashboard-school.html">
+           School
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="dashboard-analytics.html">
+           Sales Analytics
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="dashboard-media.html">
+           Social Media
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseApplications" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseApplications">
+         <i class="ri-apps-2-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Applications
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseApplications">
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="apps-calendar.html">
+           Calendar
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="apps-chat.html">
+           Chat
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="apps-email.html">
+           Email
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="apps-kanban.html">
+           Kanban
+          </a>
+         </li>
+         <li class="pe-slide-item pe-has-sub">
+          <a aria-controls="collapseECommerce" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseECommerce">
+           <span class="pe-nav-sub-content">
+            E-Commerce
+           </span>
+           <i class="ri-arrow-down-s-line pe-nav-arrow">
+           </i>
+          </a>
+          <ul class="pe-slide-menu collapse" id="collapseECommerce">
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-products.html">
+             Products
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-products-list.html">
+             Product List
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-products-details.html">
+             Product Details
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-create-products.html">
+             Create Product
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-customer.html">
+             Customer
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-customer-details.html">
+             Customer Details
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-order.html">
+             Orders
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-order-details.html">
+             Order Details
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-cart.html">
+             Cart
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-checkout.html">
+             Checkout
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-ecommerce-wishlist.html">
+             Wishlist
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li class="pe-slide-item pe-has-sub">
+          <a aria-controls="collapseSchool" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseSchool">
+           <span class="pe-nav-sub-content">
+            School
+           </span>
+           <i class="ri-arrow-down-s-line pe-nav-arrow">
+           </i>
+          </a>
+          <ul class="pe-slide-menu collapse" id="collapseSchool">
+           <li class="pe-slide-item pe-has-sub">
+            <a aria-controls="collapseStudents" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseStudents">
+             <span class="pe-nav-sub-content">
+              Student
+             </span>
+             <i class="ri-arrow-down-s-line pe-nav-arrow">
+             </i>
+            </a>
+            <ul class="pe-slide-menu collapse" id="collapseStudents">
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="apps-school-students.html">
+               All Students
+              </a>
+             </li>
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="apps-school-admission-form.html">
+               Admission Form
+              </a>
+             </li>
+            </ul>
+           </li>
+           <li class="pe-slide-item pe-has-sub">
+            <a aria-controls="collapseTeacher" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseTeacher">
+             <span class="pe-nav-sub-content">
+              Teacher
+             </span>
+             <i class="ri-arrow-down-s-line pe-nav-arrow">
+             </i>
+            </a>
+            <ul class="pe-slide-menu collapse" id="collapseTeacher">
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="apps-teacher.html">
+               All Teacher
+              </a>
+             </li>
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="apps-teacher-schedule.html">
+               Schedule
+              </a>
+             </li>
+            </ul>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-school-parents.html">
+             Parents
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-school-courses.html">
+             Course
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="apps-school-exam.html">
+             Exam
+            </a>
+           </li>
+          </ul>
+         </li>
+        </ul>
+       </li>
+       <!-- Pages -->
+       <li class="pe-menu-title">
+        Pages
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseAuth" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseAuth">
+         <i class="ri-user-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Authentication
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseAuth">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Authentication
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-signin.html">
+           Sign in
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-signup.html">
+           Register
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-forgot-password.html">
+           Forgot Password
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-two-step-verify.html">
+           Two Step Verification
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-reset-password.html">
+           Reset Password
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-email-verify.html">
+           Email Verification
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="auth-signout.html">
+           Sign out
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapsePages" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapsePages">
+         <i class="ri-pages-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Pages
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapsePages">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Pages
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-starter.html">
+           Starter Page
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-profile.html">
+           Profile
+          </a>
+         </li>
+         <li class="pe-slide-item pe-has-sub">
+          <a aria-controls="collapseBlogs" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseBlogs">
+           <span class="pe-nav-sub-content">
+            Blogs
+           </span>
+           <i class="ri-arrow-down-s-line pe-nav-arrow">
+           </i>
+          </a>
+          <ul class="pe-slide-menu collapse" id="collapseBlogs">
+           <li class="slide pe-nav-content1">
+            <a href="javascript:void(0)">
+             Blog
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="pages-blog-list.html">
+             Blog List
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="pages-blog-details.html">
+             Blog Details
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="pages-blog-create.html">
+             Create Blog
+            </a>
+           </li>
+          </ul>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-pricing.html">
+           Pricing
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-privacy-policy.html">
+           Privacy Policy
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-terms-conditions.html">
+           Terms &amp; Conditions
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-timeline.html">
+           Timeline
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-faqs.html">
+           FAQs
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="pages-billing-subscription.html">
+           Billing &amp; Subscription
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="not-authorize.html">
+           Not Authorized
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="coming-soon.html">
+           Comming Soon
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="under-maintenance.html">
+           Maintenance
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="error.html">
+           Error
+          </a>
+         </li>
+        </ul>
+       </li>
+       <!-- Components -->
+       <li class="pe-menu-title">
+        Components
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseBaseUI" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseBaseUI">
+         <i class="ri-pencil-ruler-2-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Base UI
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseBaseUI">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Base UI
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-accordions.html">
+           Accordions
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-alerts.html">
+           Alert
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-avatars.html">
+           Avatar
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-badges.html">
+           Badge
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-breadcrumbs.html">
+           Breadcrumb
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-buttons.html">
+           Buttons
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-button-group.html">
+           Button Group
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-card.html">
+           Cards
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-cookie.html">
+           Cookie
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-carousel.html">
+           Carousel
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-dropdowns.html">
+           Dropdown
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-images-figures.html">
+           Images &amp; Figures
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-links.html">
+           Links
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-list.html">
+           List Group
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tabs.html">
+           Nav &amp; Tabs
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-pagination.html">
+           Pagination
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-popover.html">
+           Popovers
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-progress.html">
+           Progress
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-spinner.html">
+           Spinners
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-separator.html">
+           Separator
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-modal.html">
+           Modal
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-offcanvas.html">
+           Offcanvas
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-placeholders.html">
+           Placeholders
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-toast.html">
+           Toasts
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tooltips.html">
+           Tooltips
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-typography.html">
+           Typography
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-utilities.html">
+           Utilities
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseAdvancedUI" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseAdvancedUI">
+         <i class="ri-color-filter-ai-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Advanced UI
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseAdvancedUI">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Advanced UI
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-block.html">
+           Block
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-countup.html">
+           Count Up
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-draggable-cards.html">
+           Draggable Cards
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-media-player.html">
+           Media Player
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-ratings.html">
+           Rating
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-ribbons.html">
+           Ribbons
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-scrollspy.html">
+           Scroll Spy
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-sortable-js.html">
+           Sortable JS
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-sweetalert2.html">
+           Sweet Alert
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-advance-swiper.html">
+           Swiper JS
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tour.html">
+           Tour
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-treeview.html">
+           Tree View
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseFroms" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseFroms">
+         <i class="ri-information-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Forms
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseFroms">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Forms
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-elements.html">
+           Input
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-checkboxs-radios.html">
+           Checkbox &amp; Radios
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-input-group.html">
+           Inout Group
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-select.html">
+           Form Select
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-range.html">
+           Range Slider
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-input-spin.html">
+           Input Spin
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-input-masks.html">
+           Input Masks
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-file-uploads.html">
+           File Uploads
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-date-picker.html">
+           Date,Time Picker
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-floating-labels.html">
+           Floating Label
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-layout.html">
+           Form Layout
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-editor.html">
+           Editor
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-validation.html">
+           Form Validation
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-wizards.html">
+           Form Wizards
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-form-advanced.html">
+           Form Advanced
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseTables" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseTables">
+         <i class="ri-table-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Tables
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseTables">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Tables
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tables-basic.html">
+           Basic Tables
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tables-listjs.html">
+           List JS Table
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tables-gridjs.html">
+           Grid JS Table
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="ui-tables-datatables.html">
+           Datatables
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseCharts" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseCharts">
+         <i class="ri-line-chart-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Charts
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseCharts">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Charts
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="chart-apex-line.html">
+           Apex Charts
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="chart-js-chart.html">
+           Chartjs Charts
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="echart-chart.html">
+           Echart Charts
+          </a>
+         </li>
+        </ul>
+       </li>
+       <!-- Icons & Maps -->
+       <li class="pe-menu-title">
+        Icons &amp; Maps
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseIcons" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseIcons">
+         <i class="ri-compasses-2-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Icons
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseIcons">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Icons
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="icons-remix.html">
+           Remix Icons
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="icons-bootstrap.html">
+           Bootstrap Icons
+          </a>
+         </li>
+        </ul>
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseMaps" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMaps">
+         <i class="ri-compass-3-line pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Maps
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseMaps">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Maps
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="google-maps.html">
+           Google Maps
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="maps-leaflet.html">
+           Leaflet Maps
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="maps-vector.html">
+           Vector Maps
+          </a>
+         </li>
+        </ul>
+       </li>
+       <!-- Other -->
+       <li class="pe-menu-title">
+        Other
+       </li>
+       <li class="pe-slide pe-has-sub">
+        <a aria-controls="collapseMenuLavels" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenuLavels">
+         <i class="ri-flow-chart pe-nav-icon">
+         </i>
+         <span class="pe-nav-content">
+          Menu levels
+         </span>
+         <i class="ri-arrow-down-s-line pe-nav-arrow">
+         </i>
+        </a>
+        <ul class="pe-slide-menu collapse" id="collapseMenuLavels">
+         <li class="slide pe-nav-content1">
+          <a href="javascript:void(0)">
+           Menu levels
+          </a>
+         </li>
+         <li class="pe-slide-item">
+          <a class="pe-nav-link" href="#!">
+           Level 1.1
+          </a>
+         </li>
+         <li class="pe-slide-item pe-has-sub">
+          <a aria-controls="collapseMenuLavels2" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenuLavels2">
+           <span class="pe-nav-sub-content">
+            Level 1.2
+           </span>
+           <i class="ri-arrow-down-s-line pe-nav-arrow">
+           </i>
+          </a>
+          <ul class="pe-slide-menu collapse" id="collapseMenuLavels2">
+           <li class="slide pe-nav-content1">
+            <a href="javascript:void(0)">
+             Level 1.2
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="#!">
+             Level 2.1
+            </a>
+           </li>
+           <li class="pe-slide-item">
+            <a class="pe-nav-link" href="#!">
+             Level 2.2
+            </a>
+           </li>
+           <li class="pe-slide-item pe-has-sub">
+            <a aria-controls="collapseMenuLavels3" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenuLavels3">
+             <span class="pe-nav-sub-content">
+              Level 2.3
+             </span>
+             <i class="ri-arrow-down-s-line pe-nav-arrow">
+             </i>
+            </a>
+            <ul class="pe-slide-menu collapse" id="collapseMenuLavels3">
+             <li class="slide pe-nav-content1">
+              <a href="javascript:void(0)">
+               Level 2.3
+              </a>
+             </li>
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="#!">
+               Level 3.1
+              </a>
+             </li>
+             <li class="pe-slide-item">
+              <a class="pe-nav-link" href="#!">
+               Level 3.2
+              </a>
+             </li>
+            </ul>
+           </li>
+          </ul>
+         </li>
+        </ul>
+       </li>
+      </ul>
+      
+     </div>
+    </nav>
+   </aside>
+   <aside class="pe-app-sidebar horizontal-sidebar" id="horizontal-aside">
+    <!-- data-simplebar id="sidebar-simplebar" -->
+    <nav class="pe-app-sidebar-menu nav nav-pills">
+     <ul class="pe-horizontal-menu mb-0 list-unstyled" id="horizontal-menu">
+      <!-- Main Menu -->
+      <li class="pe-menu-title">
+       Main
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapseDashboards" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseDashboards">
+        <i class="ri-dashboard-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         Dashboards
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" id="collapseDashboards">
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="index.html">
+          E-Commerece
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="dashboard-school.html">
+          School
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="dashboard-analytics.html">
+          Sales Analytics
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="dashboard-media.html">
+          Social Media
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapseApplications" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseApplications">
+        <i class="ri-apps-2-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         Applications
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" id="collapseApplications">
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="apps-calendar.html">
+          Calendar
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="apps-chat.html">
+          Chat
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="apps-email.html">
+          Email
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="apps-kanban.html">
+          Kanban
+         </a>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseECommerce" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseECommerce">
+          <span class="pe-nav-sub-content">
+           E-Commerce
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseECommerce">
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-products.html">
+            Products
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-products-list.html">
+            Product List
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-products-details.html">
+            Product Details
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-create-products.html">
+            Create Product
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-customer.html">
+            Customer
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-customer-details.html">
+            Customer Details
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-order.html">
+            Orders
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-order-details.html">
+            Order Details
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-cart.html">
+            Cart
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-checkout.html">
+            Checkout
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-ecommerce-wishlist.html">
+            Wishlist
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseSchool" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseSchool">
+          <span class="pe-nav-sub-content">
+           School
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseSchool">
+          <li class="pe-slide-item pe-has-sub">
+           <a aria-controls="collapseStudent" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseStudents">
+            <span class="pe-nav-sub-content">
+             Student
+            </span>
+            <i class="ri-arrow-down-s-line pe-nav-arrow">
+            </i>
+           </a>
+           <ul class="pe-slide-menu collapse" id="collapseStudents">
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="apps-school-students.html">
+              All Students
+             </a>
+            </li>
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="apps-school-admission-form.html">
+              Admission Form
+             </a>
+            </li>
+           </ul>
+          </li>
+          <li class="pe-slide-item pe-has-sub">
+           <a aria-controls="collapseTeacher" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseTeacher">
+            <span class="pe-nav-sub-content">
+             Teacher
+            </span>
+            <i class="ri-arrow-down-s-line pe-nav-arrow">
+            </i>
+           </a>
+           <ul class="pe-slide-menu collapse" id="collapseTeacher">
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="apps-teacher.html">
+              All Teacher
+             </a>
+            </li>
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="apps-teacher-schedule.html">
+              Schedule
+             </a>
+            </li>
+           </ul>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-school-parents.html">
+            Parents
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-school-courses.html">
+            Course
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="apps-school-exam.html">
+            Exam
+           </a>
+          </li>
+         </ul>
+        </li>
+       </ul>
+      </li>
+      <!-- Pages -->
+      <li class="pe-menu-title">
+       Pages
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapseAuth" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseAuth">
+        <i class="ri-user-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         Authentication
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" id="collapseAuth">
+        <li class="slide pe-nav-content1">
+         <a href="javascript:void(0)">
+          Authentication
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-signin.html">
+          Sign in
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-signup.html">
+          Register
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-forgot-password.html">
+          Forgot Password
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-two-step-verify.html">
+          Two Step Verification
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-reset-password.html">
+          Reset Password
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="auth-email-verify.html">
+          Email Verification
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="coming-soon.html">
+          Log out
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapsePages" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapsePages">
+        <i class="ri-pages-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         Pages
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" id="collapsePages">
+        <li class="slide pe-nav-content1">
+         <a href="javascript:void(0)">
+          Pages
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-starter.html">
+          Starter Page
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-profile.html">
+          Profile
+         </a>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseBlogs" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseBlogs">
+          <span class="pe-nav-sub-content">
+           Blogs
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseBlogs">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Blog
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="pages-blog-list.html">
+            Blog List
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="pages-blog-details.html">
+            Blog Details
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="pages-blog-create.html">
+            Create Blog
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-pricing.html">
+          Pricing
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-privacy-policy.html">
+          Privacy Policy
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-terms-conditions.html">
+          Terms &amp; Conditions
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-timeline.html">
+          Timeline
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-faqs.html">
+          FAQs
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="pages-billing-subscription.html">
+          Billing &amp; Subscription
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="not-authorize.html">
+          Not Authorized
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="coming-soon.html">
+          Comming Soon
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="under-maintenance.html">
+          Maintenance
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="error.html">
+          Error
+         </a>
+        </li>
+       </ul>
+      </li>
+      <!-- Components -->
+      <li class="pe-menu-title">
+       Components
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapseBaseUI" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseBaseUI">
+        <i class="ri-pencil-ruler-2-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         Base UI
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" data-simplebar="" id="collapseBaseUI" style="max-height: 550px;">
+        <li class="slide pe-nav-content1">
+         <a href="javascript:void(0)">
+          Base UI
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-accordions.html">
+          Accordions
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-alerts.html">
+          Alert
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-avatars.html">
+          Avatar
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-badges.html">
+          Badge
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-breadcrumbs.html">
+          Breadcrumb
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-buttons.html">
+          Buttons
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-button-group.html">
+          Button Group
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-card.html">
+          Cards
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-cookie.html">
+          Cookie
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-carousel.html">
+          Carousel
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-dropdowns.html">
+          Dropdown
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-images-figures.html">
+          Images &amp; Figures
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-links.html">
+          Links
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-list.html">
+          List Group
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-tabs.html">
+          Nav &amp; Tabs
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-pagination.html">
+          Pagination
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-popover.html">
+          Popovers
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-progress.html">
+          Progress
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-spinner.html">
+          Spinners
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-separator.html">
+          Separator
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-modal.html">
+          Modal
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-offcanvas.html">
+          Off Canvas
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-placeholders.html">
+          Placeholders
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-toast.html">
+          Toasts
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-tooltips.html">
+          Tooltips
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-typography.html">
+          Typography
+         </a>
+        </li>
+        <li class="pe-slide-item">
+         <a class="pe-nav-link" href="ui-utilities.html">
+          Utilities
+         </a>
+        </li>
+       </ul>
+      </li>
+      <li class="pe-slide pe-has-sub">
+       <a aria-controls="collapseMore" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMore">
+        <i class="ri-color-filter-ai-line pe-nav-icon">
+        </i>
+        <span class="pe-nav-content">
+         More
+        </span>
+        <i class="ri-arrow-down-s-line pe-nav-arrow">
+        </i>
+       </a>
+       <ul class="pe-slide-menu collapse" id="collapseMore">
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseAdvancedUI" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseAdvancedUI">
+          <span class="pe-nav-sub-content">
+           Advanced UI
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseAdvancedUI">
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-block.html">
+            Block
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-countup.html">
+            Count Up
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-draggable-cards.html">
+            Draggable Cards
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-media-player.html">
+            Media Player
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-ratings.html">
+            Rating
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-ribbons.html">
+            Ribbons
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-scrollspy.html">
+            Scroll Spy
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-sortable-js.html">
+            Sortable JS
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-sweetalert2.html">
+            Sweet Alert
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-advance-swiper.html">
+            Swiper JS
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-tour.html">
+            Tour
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-treeview.html">
+            Tree View
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseForms" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseForms">
+          <span class="pe-nav-sub-content">
+           Forms
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseFroms">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Forms
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-elements.html">
+            Input
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-checkboxs-radios.html">
+            Checkbox &amp; Radios
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-input-group.html">
+            Inout Group
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-select.html">
+            Form Select
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-range.html">
+            Range Slider
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-input-spin.html">
+            Input Spin
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-input-masks.html">
+            Input Masks
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-file-uploads.html">
+            File Uploads
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-date-picker.html">
+            Date,Time Picker
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-floating-labels.html">
+            Floating Label
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-layout.html">
+            Form Layout
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-editor.html">
+            Editor
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-validation.html">
+            Form Validation
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-wizards.html">
+            Form Wizards
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-form-advanced.html">
+            Form Advanced
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseTables" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseTables">
+          <span class="pe-nav-sub-content">
+           Tables
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseTables">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Tables
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-tables-basic.html">
+            Basic Tables
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-tables-listjs.html">
+            List JS Table
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-tables-gridjs.html">
+            Grid JS Table
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="ui-tables-datatables.html">
+            Datatables
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseCharts" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseCharts">
+          <span class="pe-nav-sub-content">
+           Charts
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseCharts">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Charts
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="chart-apex-line.html">
+            Apex Charts
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="chart-js-chart.html">
+            Chartjs Charts
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="echart-chart.html">
+            Echart Charts
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseIcons" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseIcons">
+          <span class="pe-nav-sub-content">
+           Icons
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseIcons">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Icons
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="icons-remix.html">
+            Remix Icons
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="icons-bootstrap.html">
+            Bootstrap Icons
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseMaps" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMaps">
+          <span class="pe-nav-sub-content">
+           Maps
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseMaps">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Maps
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="google-maps.html">
+            Google Maps
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="maps-leaflet.html">
+            Leaflet Maps
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="maps-vector.html">
+            Vector Maps
+           </a>
+          </li>
+         </ul>
+        </li>
+        <li class="pe-slide-item pe-has-sub">
+         <a aria-controls="collapseMenulevels" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenulevels">
+          <span class="pe-nav-sub-content">
+           Menu levels
+          </span>
+          <i class="ri-arrow-down-s-line pe-nav-arrow">
+          </i>
+         </a>
+         <ul class="pe-slide-menu collapse" id="collapseMenuLavels">
+          <li class="slide pe-nav-content1">
+           <a href="javascript:void(0)">
+            Menu levels
+           </a>
+          </li>
+          <li class="pe-slide-item">
+           <a class="pe-nav-link" href="#!">
+            Level 1.1
+           </a>
+          </li>
+          <li class="pe-slide-item pe-has-sub">
+           <a aria-controls="collapseMenuLavels2" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenuLavels2">
+            <span class="pe-nav-sub-content">
+             Level 1.2
+            </span>
+            <i class="ri-arrow-down-s-line pe-nav-arrow">
+            </i>
+           </a>
+           <ul class="pe-slide-menu collapse" id="collapseMenuLavels2">
+            <li class="slide pe-nav-content1">
+             <a href="javascript:void(0)">
+              Level 1.2
+             </a>
+            </li>
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="#!">
+              Level 2.1
+             </a>
+            </li>
+            <li class="pe-slide-item">
+             <a class="pe-nav-link" href="#!">
+              Level 2.2
+             </a>
+            </li>
+            <li class="pe-slide-item pe-has-sub">
+             <a aria-controls="collapseMenuLavels3" aria-expanded="false" class="pe-nav-link" data-bs-toggle="collapse" href="#collapseMenuLavels3">
+              <span class="pe-nav-sub-content">
+               Level 2.3
+              </span>
+              <i class="ri-arrow-down-s-line pe-nav-arrow">
+              </i>
+             </a>
+             <ul class="pe-slide-menu collapse" id="collapseMenuLavels3">
+              <li class="slide pe-nav-content1">
+               <a href="javascript:void(0)">
+                Level 2.3
+               </a>
+              </li>
+              <li class="pe-slide-item">
+               <a class="pe-nav-link" href="#!">
+                Level 3.1
+               </a>
+              </li>
+              <li class="pe-slide-item">
+               <a class="pe-nav-link" href="#!">
+                Level 3.2
+               </a>
+              </li>
+             </ul>
+            </li>
+           </ul>
+          </li>
+         </ul>
+        </li>
+       </ul>
+      </li>
+     </ul>
+    </nav>
+   </aside>
+   <div class="sidebar-backdrop" id="sidebar-backdrop">
+   </div>
+   <main class="app-wrapper">
+    <div class="container-fluid">
+     <div class="main-breadcrumb d-flex align-items-center my-3 position-relative">
+      <h2 class="breadcrumb-title mb-0 flex-grow-1 fs-14">
+       Badges
+      </h2>
+      <div class="flex-shrink-0">
+       <nav aria-label="breadcrumb">
+        <ol class="breadcrumb justify-content-end mb-0">
+         <li class="breadcrumb-item">
+          <a href="javascript:void(0)">
+           Base UI
+          </a>
+         </li>
+         <li aria-current="page" class="breadcrumb-item active">
+          Badges
+         </li>
+        </ol>
+       </nav>
+      </div>
+     </div>
+     <div class="row">
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Default Badges
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="default-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-default-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-default-badges" data-bs-toggle="pill" id="html-default-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-default-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-default-badges" data-bs-toggle="pill" id="preview-default-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="tab-content" id="default-badgesContent">
+         <div aria-labelledby="html-default-badges-tab" class="tab-pane fade show active" id="html-default-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <p class="text-muted mb-6">
+            Bootstrap badges are created using the
+            <code>
+             .badge
+            </code>
+            class and can be customized with color classes like
+            <code>
+             .bg-primary
+            </code>
+            ,
+            <code>
+             .bg-secondary
+            </code>
+            , and more to match your design requirements.
+           </p>
+           <div class="d-flex flex-wrap gap-2">
+            <span class="badge bg-primary">
+             Primary
+            </span>
+            <span class="badge bg-secondary">
+             Secondary
+            </span>
+            <span class="badge bg-success">
+             Success
+            </span>
+            <span class="badge bg-info">
+             Info
+            </span>
+            <span class="badge bg-warning">
+             Warning
+            </span>
+            <span class="badge bg-danger">
+             Danger
+            </span>
+            <span class="badge bg-dark">
+             Dark
+            </span>
+            <span class="badge bg-light text-body">
+             Light
+            </span>
+           </div>
+          </div>
+         </div>
+         <div aria-labelledby="preview-default-badges-tab" class="tab-pane fade" id="preview-default-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <pre class="language-html"><code>&lt;span class="badge bg-primary"&gt;Primary&lt;/span&gt;
+&lt;span class="badge bg-secondary"&gt;Secondary&lt;/span&gt;
+&lt;span class="badge bg-success"&gt;Success&lt;/span&gt;
+&lt;span class="badge bg-info"&gt;Info&lt;/span&gt;
+&lt;span class="badge bg-warning"&gt;Warning&lt;/span&gt;
+&lt;span class="badge bg-danger"&gt;Danger&lt;/span&gt;
+&lt;span class="badge bg-dark"&gt;Dark&lt;/span&gt;
+&lt;span class="badge bg-light text-body"&gt;Light&lt;/span&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Pill-Shaped Badge
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="badge-tabs" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-badge" aria-selected="true" class="nav-link active" data-bs-target="#html-badge" data-bs-toggle="pill" id="html-badge-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-badge" aria-selected="false" class="nav-link" data-bs-target="#preview-badge" data-bs-toggle="pill" id="preview-badge-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="tab-content" id="badge-tabs-content">
+         <div aria-labelledby="html-badge-tab" class="tab-pane fade show active" id="html-badge" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <p class="text-muted mb-6">
+            To create a
+            <strong>
+             badge
+            </strong>
+            with a primary background and a rounded pill shape, use the following Bootstrap classes:
+            <code>
+             .badge
+            </code>
+            ,
+            <code>
+             .bg-primary
+            </code>
+            , and
+            <code>
+             .rounded-pill
+            </code>
+            .
+           </p>
+           <div class="d-flex flex-wrap gap-2">
+            <span class="badge bg-primary rounded-pill">
+             Primary
+            </span>
+            <span class="badge bg-secondary rounded-pill">
+             Secondary
+            </span>
+            <span class="badge bg-success rounded-pill">
+             Success
+            </span>
+            <span class="badge bg-info rounded-pill">
+             Info
+            </span>
+            <span class="badge bg-warning rounded-pill">
+             Warning
+            </span>
+            <span class="badge bg-danger rounded-pill">
+             Danger
+            </span>
+            <span class="badge bg-dark rounded-pill">
+             Dark
+            </span>
+            <span class="badge bg-light rounded-pill text-body">
+             Light
+            </span>
+           </div>
+          </div>
+         </div>
+         <div aria-labelledby="preview-badge-tab" class="tab-pane fade" id="preview-badge" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <pre class="language-html"><code>&lt;span class="badge bg-primary rounded-pill"&gt;Primary&lt;/span&gt;
+&lt;span class="badge bg-secondary rounded-pill"&gt;Secondary&lt;/span&gt;
+&lt;span class="badge bg-success rounded-pill"&gt;Success&lt;/span&gt;
+&lt;span class="badge bg-info rounded-pill"&gt;Info&lt;/span&gt;
+&lt;span class="badge bg-warning rounded-pill"&gt;Warning&lt;/span&gt;
+&lt;span class="badge bg-danger rounded-pill"&gt;Danger&lt;/span&gt;
+&lt;span class="badge bg-dark rounded-pill"&gt;Dark&lt;/span&gt;
+&lt;span class="badge bg-light rounded-pill text-body"&gt;Light&lt;/span&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Light Badges
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="light-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-light-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-light-badges" data-bs-toggle="pill" id="html-light-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-light-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-light-badges" data-bs-toggle="pill" id="preview-light-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="tab-content" id="light-badgesContent">
+         <div aria-labelledby="html-light-badges-tab" class="tab-pane fade show active" id="html-light-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <p class="text-muted mb-6">
+            To create
+            <strong>
+             Light badges
+            </strong>
+            in Bootstrap, utilize the
+            <code>
+             .badge
+            </code>
+            class. You can enhance the appearance of your badges by applying color classes such as
+            <code>
+             .bg-primary-subtle
+            </code>
+            ,
+            <code>
+             .badge-secondary-subtle
+            </code>
+            etc.
+           </p>
+           <div class="d-flex flex-wrap gap-2">
+            <span class="badge bg-primary-subtle text-primary">
+             Primary
+            </span>
+            <span class="badge bg-secondary-subtle text-secondary">
+             Secondary
+            </span>
+            <span class="badge bg-success-subtle text-success">
+             Success
+            </span>
+            <span class="badge bg-info-subtle text-info">
+             Info
+            </span>
+            <span class="badge bg-warning-subtle text-warning">
+             Warning
+            </span>
+            <span class="badge bg-danger-subtle text-danger">
+             Danger
+            </span>
+            <span class="badge bg-dark-subtle text-body">
+             Dark
+            </span>
+            <span class="badge bg-light-subtle text-body text-body">
+             Light
+            </span>
+           </div>
+          </div>
+         </div>
+         <div aria-labelledby="preview-light-badges-tab" class="tab-pane fade" id="preview-light-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <pre class="language-html"><code>&lt;span class="badge bg-primary-subtle text-primary"&gt;Primary&lt;/span&gt;
+&lt;span class="badge bg-secondary-subtle text-secondary"&gt;Secondary&lt;/span&gt;
+&lt;span class="badge bg-success-subtle text-success"&gt;Success&lt;/span&gt;
+&lt;span class="badge bg-info-subtle text-info"&gt;Info&lt;/span&gt;
+&lt;span class="badge bg-warning-subtle text-warning"&gt;Warning&lt;/span&gt;
+&lt;span class="badge bg-danger-subtle text-danger"&gt;Danger&lt;/span&gt;
+&lt;span class="badge bg-dark-subtle text-body"&gt;Dark&lt;/span&gt;
+&lt;span class="badge bg-light-subtle text-body text-body"&gt;Light&lt;/span&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Pill-Shaped Light Badges
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="pill-light-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-pill-light-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-pill-light-badges" data-bs-toggle="pill" id="html-pill-light-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-pill-light-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-pill-light-badges" data-bs-toggle="pill" id="preview-pill-light-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="tab-content" id="pill-light-badgesContent">
+         <div aria-labelledby="html-pill-light-badges-tab" class="tab-pane fade show active" id="html-pill-light-badges" role="tabpanel" tabindex="0">
+          <hr class="m-0"/>
+          <div class="card-body">
+           <p class="text-muted mb-6">
+            To create a stylish
+            <strong>
+             badge
+            </strong>
+            with a primary color background and a rounded pill shape, you can utilize the
+            <code>
+             .badge
+            </code>
+            ,
+            <code>
+             .bg-primary-subtle
+            </code>
+            , and
+            <code>
+             .rounded-pill
+            </code>
+            classes.
+           </p>
+           <div class="d-flex flex-wrap gap-2">
+            <span class="badge rounded-pill bg-primary-subtle text-primary">
+             Primary
+            </span>
+            <span class="badge rounded-pill bg-secondary-subtle text-secondary">
+             Secondary
+            </span>
+            <span class="badge rounded-pill bg-success-subtle text-success">
+             Success
+            </span>
+            <span class="badge rounded-pill bg-info-subtle text-info">
+             Info
+            </span>
+            <span class="badge rounded-pill bg-warning-subtle text-warning">
+             Warning
+            </span>
+            <span class="badge rounded-pill bg-danger-subtle text-danger">
+             Danger
+            </span>
+            <span class="badge rounded-pill bg-dark-subtle text-body">
+             Dark
+            </span>
+            <span class="badge rounded-pill bg-light-subtle text-body">
+             Light
+            </span>
+           </div>
+          </div>
+         </div>
+         <div aria-labelledby="preview-pill-light-badges-tab" class="tab-pane fade" id="preview-pill-light-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <pre class="language-html"><code>&lt;span class="badge rounded-pill bg-primary-subtle text-primary"&gt;Primary&lt;/span&gt;
+&lt;span class="badge rounded-pill bg-secondary-subtle text-secondary"&gt;Secondary&lt;/span&gt;
+&lt;span class="badge rounded-pill bg-success-subtle text-success"&gt;Success&lt;/span&gt;
+&lt;span class="badge rounded-pill bg-info-subtle text-info"&gt;Info&lt;/span&gt;
+&lt;span class="badge rounded-pill bg-warning-subtle text-warning"&gt;Warning&lt;/span&gt;
+&lt;span class="badge rounded-pill bg-danger-subtle text-danger"&gt;Danger&lt;/span&gt;
+&lt;span class="badge rounded-pill bg-dark-subtle text-body"&gt;Dark&lt;/span&gt;
+&lt;span class="badge rounded-pill bg-light-subtle text-body"&gt;Light&lt;/span&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Outline Badges
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="outline-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-outline-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-outline-badges" data-bs-toggle="pill" id="html-outline-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-outline-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-outline-badges" data-bs-toggle="pill" id="preview-outline-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="tab-content" id="outline-badgesContent">
+         <div aria-labelledby="html-outline-badges-tab" class="tab-pane fade show active" id="html-outline-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <p class="text-muted mb-6">
+            Use
+            <strong>
+             default badges
+            </strong>
+            in Bootstrap with the
+            <code>
+             .badge
+            </code>
+            class. Add color classes like
+            <code>
+             .border
+            </code>
+            ,
+            <code>
+             .border-*
+            </code>
+            , etc., to style the badge.
+           </p>
+           <div class="d-flex flex-wrap gap-2">
+            <span class="badge border border-primary text-primary">
+             Primary
+            </span>
+            <span class="badge border border-secondary text-secondary">
+             Secondary
+            </span>
+            <span class="badge border border-success text-success">
+             Success
+            </span>
+            <span class="badge border border-info text-info">
+             Info
+            </span>
+            <span class="badge border border-warning text-warning">
+             Warning
+            </span>
+            <span class="badge border border-danger text-danger">
+             Danger
+            </span>
+            <span class="badge border border-dark text-body">
+             Dark
+            </span>
+            <span class="badge border border-light text-body">
+             Light
+            </span>
+           </div>
+          </div>
+         </div>
+         <div aria-labelledby="preview-outline-badges-tab" class="tab-pane fade" id="preview-outline-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <pre class="language-html"><code>&lt;span class="badge border border-primary text-primary"&gt;Primary&lt;/span&gt;
+&lt;span class="badge border border-secondary text-secondary"&gt;Secondary&lt;/span&gt;
+&lt;span class="badge border border-success text-success"&gt;Success&lt;/span&gt;
+&lt;span class="badge border border-info text-info"&gt;Info&lt;/span&gt;
+&lt;span class="badge border border-warning text-warning"&gt;Warning&lt;/span&gt;
+&lt;span class="badge border border-danger text-danger"&gt;Danger&lt;/span&gt;
+&lt;span class="badge border border-dark text-body"&gt;Dark&lt;/span&gt;
+&lt;span class="badge border border-light text-body"&gt;Light&lt;/span&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Pill-Shaped Outline Badges
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="pill-outline-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-pill-outline-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-pill-outline-badges" data-bs-toggle="pill" id="html-pill-outline-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-pill-outline-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-pill-outline-badges" data-bs-toggle="pill" id="preview-pill-outline-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="tab-content" id="pill-outline-badgesContent">
+         <div aria-labelledby="html-pill-outline-badges-tab" class="tab-pane fade show active" id="html-pill-outline-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <p class="text-muted mb-6">
+            Create a
+            <strong>
+             badge
+            </strong>
+            with a primary background and rounded pill shape using
+            <code>
+             .badge
+            </code>
+            ,
+            <code>
+             .border
+            </code>
+            ,
+            <code>
+             .border-*
+            </code>
+            and
+            <code>
+             .rounded-pill
+            </code>
+            classes.
+           </p>
+           <div class="d-flex flex-wrap gap-2">
+            <span class="badge rounded-pill border border-primary text-primary">
+             Primary
+            </span>
+            <span class="badge rounded-pill border border-secondary text-secondary">
+             Secondary
+            </span>
+            <span class="badge rounded-pill border border-success text-success">
+             Success
+            </span>
+            <span class="badge rounded-pill border border-info text-info">
+             Info
+            </span>
+            <span class="badge rounded-pill border border-warning text-warning">
+             Warning
+            </span>
+            <span class="badge rounded-pill border border-danger text-danger">
+             Danger
+            </span>
+            <span class="badge rounded-pill border border-dark text-body">
+             Dark
+            </span>
+            <span class="badge rounded-pill border border-light text-body">
+             Light
+            </span>
+           </div>
+          </div>
+         </div>
+         <div aria-labelledby="preview-pill-outline-badges-tab" class="tab-pane fade" id="preview-pill-outline-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <pre class="language-html"><code>&lt;span class="badge rounded-pill border border-primary text-primary"&gt;Primary&lt;/span&gt;
+&lt;span class="badge rounded-pill border border-secondary text-secondary"&gt;Secondary&lt;/span&gt;
+&lt;span class="badge rounded-pill border border-success text-success"&gt;Success&lt;/span&gt;
+&lt;span class="badge rounded-pill border border-info text-info"&gt;Info&lt;/span&gt;
+&lt;span class="badge rounded-pill border border-warning text-warning"&gt;Warning&lt;/span&gt;
+&lt;span class="badge rounded-pill border border-danger text-danger"&gt;Danger&lt;/span&gt;
+&lt;span class="badge rounded-pill border border-dark text-body"&gt;Dark&lt;/span&gt;
+&lt;span class="badge rounded-pill border border-light text-body"&gt;Light&lt;/span&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Button Badges
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="button-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-button-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-button-badges" data-bs-toggle="pill" id="html-button-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-button-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-button-badges" data-bs-toggle="pill" id="preview-button-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="card-body">
+         <p class="text-muted mb-6">
+          Add a badge to a Bootstrap button by placing a
+          <code>
+           &lt;span class="badge"&gt;
+          </code>
+          inside the button. This is great for showing counts or notifications on the button.
+         </p>
+         <div class="tab-content" id="button-badgesContent">
+          <div aria-labelledby="html-button-badges-tab" class="tab-pane fade show active" id="html-button-badges" role="tabpanel" tabindex="0">
+           <div class="d-flex flex-wrap gap-4">
+            <button class="btn btn-primary" type="button">
+             Notifications
+             <span class="badge bg-warning ms-1">
+              4
+             </span>
+            </button>
+            <button class="btn btn-danger" type="button">
+             Messages
+             <span class="badge bg-success rounded-pill ms-1">
+              2
+             </span>
+            </button>
+            <button class="btn btn-success position-relative" type="button">
+             Notifications
+             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning">
+              7
+              <span class="visually-hidden">
+               New
+              </span>
+             </span>
+            </button>
+            <button class="btn btn-info position-relative" type="button">
+             Notifications
+             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary">
+              New
+              <span class="visually-hidden">
+               New
+              </span>
+             </span>
+            </button>
+           </div>
+          </div>
+          <div aria-labelledby="preview-button-badges-tab" class="tab-pane fade" id="preview-button-badges" role="tabpanel" tabindex="0">
+           <pre class="language-html"><code>&lt;button type="button" class="btn btn-primary"&gt;
+    Notifications &lt;span class="badge bg-success ms-1"&gt;4&lt;/span&gt;
+&lt;/button&gt;
+&lt;button type="button" class="btn btn-success"&gt;
+    Messages &lt;span class="badge bg-danger ms-1"&gt;2&lt;/span&gt;
+&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-secondary"&gt;
+    Draft &lt;span class="badge bg-success ms-1"&gt;2&lt;/span&gt;
+&lt;/button&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Outline Button Badges
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="outline-button-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-outline-button-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-outline-button-badges" data-bs-toggle="pill" id="html-outline-button-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-outline-button-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-outline-button-badges" data-bs-toggle="pill" id="preview-outline-button-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="card-body">
+         <p class="text-muted mb-6">
+          Add a badge to a Bootstrap button by placing a
+          <code>
+           &lt;span class="badge"&gt;
+          </code>
+          inside the button. This is great for showing counts or notifications on the button.
+         </p>
+         <div class="tab-content" id="outline-button-badgesContent">
+          <div aria-labelledby="html-outline-button-badges-tab" class="tab-pane fade show active" id="html-outline-button-badges" role="tabpanel" tabindex="0">
+           <div class="d-flex flex-wrap gap-4">
+            <button class="btn btn-outline-primary" type="button">
+             Notifications
+             <span class="badge bg-primary ms-1">
+              4
+             </span>
+            </button>
+            <button class="btn btn-outline-danger" type="button">
+             Notifications
+             <span class="badge bg-danger rounded-pill ms-1">
+              2
+             </span>
+            </button>
+            <button class="btn btn-outline-success position-relative" type="button">
+             Notifications
+             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
+              7
+              <span class="visually-hidden">
+               New
+              </span>
+             </span>
+            </button>
+            <button class="btn btn-outline-info position-relative" type="button">
+             Notifications
+             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-info">
+              New
+              <span class="visually-hidden">
+               New
+              </span>
+             </span>
+            </button>
+           </div>
+          </div>
+          <div aria-labelledby="preview-outline-button-badges-tab" class="tab-pane fade" id="preview-outline-button-badges" role="tabpanel" tabindex="0">
+           <pre class="language-html">
+                                        <code>&lt;button type="button" class="btn btn-outline-primary"&gt;
+    Notifications &lt;span class="badge bg-primary ms-1"&gt;4&lt;/span&gt;
+&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-danger"&gt;
+    Notifications &lt;span class="badge bg-danger rounded-pill ms-1"&gt;2&lt;/span&gt;
+&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-success position-relative"&gt;
+    Notifications &lt;span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success"&gt;7
+    &lt;span class="visually-hidden"&gt;New&lt;/span&gt;&lt;/span&gt;
+&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-info position-relative"&gt;
+    Notifications &lt;span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-info"&gt;New
+    &lt;span class="visually-hidden"&gt;New&lt;/span&gt;&lt;/span&gt;
+&lt;/button&gt;</code>
+                                    </pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Button Position Badges
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="button-position-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-button-position-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-button-position-badges" data-bs-toggle="pill" id="html-button-position-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-button-position-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-button-position-badges" data-bs-toggle="pill" id="preview-button-position-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="card-body">
+         <p class="text-muted mb-6">
+          Position badges on Bootstrap buttons by placing a
+          <code>
+           &lt;span class="badge position-absolute"&gt;
+          </code>
+          inside the button. Use utility classes like
+          <code>
+           .top-0
+          </code>
+          and
+          <code>
+           .end-0
+          </code>
+          to adjust the badge position.
+         </p>
+         <div class="tab-content" id="button-position-badgesContent">
+          <div aria-labelledby="html-button-position-badges-tab" class="tab-pane fade show active" id="html-button-position-badges" role="tabpanel" tabindex="0">
+           <div class="d-flex flex-wrap gap-4">
+            <button class="btn btn-primary position-relative" type="button">
+             Mails
+             <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success">
+              +9
+              <span class="visually-hidden">
+               unread messages
+              </span>
+             </span>
+            </button>
+            <button class="btn btn-light position-relative" type="button">
+             Alerts
+             <span class="position-absolute top-0 start-100 translate-middle badge border border-light-subtle rounded-circle bg-danger p-1">
+              <span class="visually-hidden">
+               unread messages
+              </span>
+             </span>
+            </button>
+            <button class="btn btn-primary position-relative p-0 icon-btn rounded" type="button">
+             <i class="ri-mail-fill">
+             </i>
+             <span class="position-absolute top-0 start-100 translate-middle badge border border-light-subtle rounded-circle bg-danger p-1">
+              <span class="visually-hidden">
+               unread messages
+              </span>
+             </span>
+            </button>
+            <button class="btn btn-light position-relative p-0 icon-btn rounded-circle" type="button">
+             <i class="ri-notification-4-fill">
+             </i>
+            </button>
+            <button class="btn btn-light position-relative p-0 icon-btn rounded-circle" type="button">
+             <i class="ri-menu-line">
+             </i>
+             <span class="position-absolute top-0 start-100 translate-middle badge border border-light-subtle rounded-circle bg-success p-1">
+              <span class="visually-hidden">
+               unread messages
+              </span>
+             </span>
+            </button>
+           </div>
+          </div>
+          <div aria-labelledby="preview-button-position-badges-tab" class="tab-pane fade" id="preview-button-position-badges" role="tabpanel" tabindex="0">
+           <pre class="language-html"><code>&lt;button type="button" class="btn btn-primary position-relative"&gt;
+    Mails &lt;span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success"&gt;+9 &lt;span class="visually-hidden"&gt;unread messages&lt;/span&gt;&lt;/span&gt;
+&lt;/button&gt;
+
+&lt;button type="button" class="btn btn-light position-relative"&gt;
+    Alerts &lt;span class="position-absolute top-0 start-100 translate-middle badge border border-light-subtle rounded-circle bg-danger p-1"&gt;&lt;span class="visually-hidden"&gt;unread messages&lt;/span&gt;&lt;/span&gt;
+&lt;/button&gt;
+
+&lt;button type="button" class="btn btn-primary position-relative p-0 icon-btn rounded"&gt;
+    &lt;i class="ri-mail-fill"&gt;&lt;/i&gt;
+    &lt;span class="position-absolute top-0 start-100 translate-middle badge border border-light-subtle rounded-circle bg-danger p-1"&gt;&lt;span class="visually-hidden"&gt;unread messages&lt;/span&gt;&lt;/span&gt;
+&lt;/button&gt;
+
+&lt;button type="button" class="btn btn-light position-relative p-0 icon-btn rounded-circle"&gt;
+    &lt;i class="ri-notification-4-fill"&gt;&lt;/i&gt;
+&lt;/button&gt;
+
+&lt;button type="button" class="btn btn-light position-relative p-0 icon-btn rounded-circle"&gt;
+    &lt;i class="ri-menu-line"&gt;&lt;/i&gt;
+    &lt;span class="position-absolute top-0 start-100 translate-middle badge border border-light-subtle rounded-circle bg-success p-1"&gt;&lt;span class="visually-hidden"&gt;unread messages&lt;/span&gt;&lt;/span&gt;
+&lt;/button&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Badge with Icons
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="icon-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-icon-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-icon-badges" data-bs-toggle="pill" id="html-icon-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-icon-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-icon-badges" data-bs-toggle="pill" id="preview-icon-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="tab-content" id="icon-badgesContent">
+         <div aria-labelledby="html-icon-badges-tab" class="tab-pane fade show active" id="html-icon-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <p class="text-muted mb-6">
+            Icon badges can be used to represent actions, statuses, or notifications visually. Combine Bootstrap's
+            <code>
+             .badge
+            </code>
+            class with an
+            <code>
+             &lt;i&gt;
+            </code>
+            icon element for a modern UI.
+           </p>
+           <div class="d-flex flex-wrap gap-2">
+            <span class="badge bg-primary">
+             <i class="ri-notification-3-line">
+             </i>
+             Alerts
+            </span>
+            <span class="badge bg-secondary-subtle text-secondary">
+             <i class="ri-mail-line">
+             </i>
+             Messages
+            </span>
+            <span class="badge bg-outline-success text-success border border-success">
+             <i class="ri-check-line">
+             </i>
+             Approved
+            </span>
+            <span class="badge bg-info rounded-pill">
+             <i class="ri-information-line">
+             </i>
+             Info
+            </span>
+            <span class="badge bg-warning-subtle text-warning rounded-pill">
+             <i class="ri-error-warning-line">
+             </i>
+             Warnings
+            </span>
+            <span class="badge bg-outline-danger-subtle text-danger border border-danger rounded-pill">
+             <i class="ri-close-line">
+             </i>
+             Errors
+            </span>
+            <span class="badge bg-light text-body position-relative">
+             <i class="ri-settings-4-line">
+             </i>
+             Settings
+             <span class="position-absolute top-0 start-100 translate-middle badge border border-light-subtle rounded-circle bg-primary p-1">
+              <span class="visually-hidden">
+               unread messages
+              </span>
+             </span>
+            </span>
+           </div>
+          </div>
+         </div>
+         <div aria-labelledby="preview-icon-badges-tab" class="tab-pane fade" id="preview-icon-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <pre class="language-html"><code>&lt;span class="badge bg-primary"&gt;&lt;i class="ri-notification-3-line"&gt;&lt;/i&gt; Alerts&lt;/span&gt;
+&lt;span class="badge bg-secondary-subtle text-secondary"&gt;&lt;i class="ri-mail-line"&gt;&lt;/i&gt; Messages&lt;/span&gt;
+&lt;span class="badge bg-outline-success text-success border border-success"&gt;&lt;i class="ri-check-line"&gt;&lt;/i&gt; Approved&lt;/span&gt;
+&lt;span class="badge bg-info rounded-pill"&gt;&lt;i class="ri-information-line"&gt;&lt;/i&gt; Info&lt;/span&gt;
+&lt;span class="badge bg-warning-subtle text-warning rounded-pill"&gt;&lt;i class="ri-error-warning-line"&gt;&lt;/i&gt; Warnings&lt;/span&gt;
+&lt;span class="badge bg-outline-danger-subtle text-danger border border-danger rounded-pill"&gt;&lt;i class="ri-close-line"&gt;&lt;/i&gt; Errors&lt;/span&gt;
+&lt;span class="badge bg-light text-body position-relative"&gt;
+    &lt;i class="ri-settings-4-line"&gt;&lt;/i&gt; Settings
+    &lt;span class="position-absolute top-0 start-100 translate-middle badge border border-light-subtle rounded-circle bg-primary p-1"&gt;
+        &lt;span class="visually-hidden"&gt;unread messages&lt;/span&gt;
+    &lt;/span&gt;
+&lt;/span&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Badges with Heading
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="heading-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-heading-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-heading-badges" data-bs-toggle="pill" id="html-heading-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-heading-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-heading-badges" data-bs-toggle="pill" id="preview-heading-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="card-body">
+         <p class="text-muted mb-6">
+          Add badges to headings by placing a
+          <code>
+           &lt;span class="badge"&gt;
+          </code>
+          next to the heading text. This is useful for highlighting important information or counts.
+         </p>
+         <div class="tab-content" id="heading-badgesContent">
+          <div aria-labelledby="html-heading-badges-tab" class="tab-pane fade show active" id="html-heading-badges" role="tabpanel" tabindex="0">
+           <div>
+            <h1>
+             Example heading
+             <span class="badge bg-primary">
+              New
+             </span>
+            </h1>
+            <h2>
+             Example heading
+             <span class="badge bg-primary">
+              New
+             </span>
+            </h2>
+            <h3>
+             Example heading
+             <span class="badge bg-primary">
+              New
+             </span>
+            </h3>
+            <h4>
+             Example heading
+             <span class="badge bg-primary">
+              New
+             </span>
+            </h4>
+            <h5>
+             Example heading
+             <span class="badge bg-primary">
+              New
+             </span>
+            </h5>
+            <h6 class="mb-0">
+             Example heading
+             <span class="badge bg-primary">
+              New
+             </span>
+            </h6>
+           </div>
+          </div>
+          <div aria-labelledby="preview-heading-badges-tab" class="tab-pane fade" id="preview-heading-badges" role="tabpanel" tabindex="0">
+           <pre class="language-html"><code>&lt;h1&gt;Example heading &lt;span class="badge bg-primary"&gt;New&lt;/span&gt;&lt;/h1&gt;
+&lt;h2&gt;Example heading &lt;span class="badge bg-primary"&gt;New&lt;/span&gt;&lt;/h2&gt;
+&lt;h3&gt;Example heading &lt;span class="badge bg-primary"&gt;New&lt;/span&gt;&lt;/h3&gt;
+&lt;h4&gt;Example heading &lt;span class="badge bg-primary"&gt;New&lt;/span&gt;&lt;/h4&gt;
+&lt;h5&gt;Example heading &lt;span class="badge bg-primary"&gt;New&lt;/span&gt;&lt;/h5&gt;
+&lt;h6 class="mb-0"&gt;Example heading &lt;span class="badge bg-primary"&gt;New&lt;/span&gt;&lt;/h6&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+      <div class="col-lg-6">
+       <div class="card card-h-100">
+        <div class="card-header d-flex align-items-center gap-3">
+         <h5 class="card-title mb-0 flex-grow-1">
+          Square Badges
+         </h5>
+         <ul class="nav nav-pills nav-preview nav-primary mb-0" id="square-badges" role="tablist">
+          <li class="nav-item" role="presentation">
+           <button aria-controls="html-square-badges" aria-selected="true" class="nav-link active" data-bs-target="#html-square-badges" data-bs-toggle="pill" id="html-square-badges-tab" role="tab" type="button">
+            HTML
+           </button>
+          </li>
+          <li class="nav-item" role="presentation">
+           <button aria-controls="preview-square-badges" aria-selected="false" class="nav-link" data-bs-target="#preview-square-badges" data-bs-toggle="pill" id="preview-square-badges-tab" role="tab" type="button">
+            Preview
+           </button>
+          </li>
+         </ul>
+        </div>
+        <div class="tab-content" id="square-badgesContent">
+         <div aria-labelledby="html-square-badges-tab" class="tab-pane fade show active" id="html-square-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <div class="d-flex flex-wrap gap-2">
+            <span class="badge border border-primary bg-primary">
+             5
+            </span>
+            <span class="badge border border-secondary bg-secondary">
+             5
+            </span>
+            <span class="badge border border-success bg-success">
+             5
+            </span>
+            <span class="badge border border-info bg-info">
+             5
+            </span>
+            <span class="badge border border-warning bg-warning">
+             5
+            </span>
+            <span class="badge border border-danger bg-danger">
+             5
+            </span>
+            <span class="badge border border-dark bg-dark">
+             5
+            </span>
+            <span class="badge border border-light bg-light text-light-emphasis">
+             5
+            </span>
+           </div>
+          </div>
+          <hr class="m-0"/>
+          <div class="card-body">
+           <p class="text-muted mb-6">
+            Theme color Archive just adding class
+            <code>
+             .badge
+            </code>
+           </p>
+           <div class="d-flex flex-wrap gap-2">
+            <span class="badge rounded-pill text-primary bg-primary-subtle">
+             5
+            </span>
+            <span class="badge rounded-pill text-secondary bg-secondary-subtle">
+             5
+            </span>
+            <span class="badge rounded-pill text-success bg-success-subtle">
+             5
+            </span>
+            <span class="badge rounded-pill text-info bg-info-subtle">
+             5
+            </span>
+            <span class="badge rounded-pill text-warning bg-warning-subtle">
+             5
+            </span>
+            <span class="badge rounded-pill text-danger bg-danger-subtle">
+             5
+            </span>
+            <span class="badge rounded-pill text-dark bg-dark-subtle">
+             5
+            </span>
+            <span class="badge rounded-pill text-dark bg-light-subtle">
+             5
+            </span>
+           </div>
+          </div>
+          <hr class="m-0"/>
+          <div class="card-body">
+           <p class="text-muted mb-6">
+            Use theme colors in badges by simply adding the
+            <code>
+             .badge
+            </code>
+           </p>
+           <div class="d-flex flex-wrap gap-2">
+            <span class="badge border text-primary border-primary-subtle">
+             <i class="ri-star-line">
+             </i>
+            </span>
+            <span class="badge border text-secondary border-secondary-subtle">
+             <i class="ri-mail-line">
+             </i>
+            </span>
+            <span class="badge border text-success border-success-subtle">
+             <i class="ri-check-line">
+             </i>
+            </span>
+            <span class="badge border text-info border-info-subtle">
+             <i class="ri-information-line">
+             </i>
+            </span>
+            <span class="badge border text-warning border-warning-subtle">
+             <i class="ri-error-warning-line">
+             </i>
+            </span>
+            <span class="badge border text-danger border-danger-subtle">
+             <i class="ri-close-line">
+             </i>
+            </span>
+            <span class="badge border text-dark border-dark-subtle">
+             <i class="ri-lock-line">
+             </i>
+            </span>
+            <span class="badge border text-dark border-light-subtle">
+             <i class="ri-settings-4-line">
+             </i>
+            </span>
+           </div>
+          </div>
+         </div>
+         <div aria-labelledby="preview-square-badges-tab" class="tab-pane fade" id="preview-square-badges" role="tabpanel" tabindex="0">
+          <div class="card-body">
+           <pre class="language-html"><code>&lt;span class="badge border border-primary bg-primary"&gt;5&lt;/span&gt;
+&lt;span class="badge border border-secondary bg-secondary"&gt;5&lt;/span&gt;
+&lt;span class="badge border border-success bg-success"&gt;5&lt;/span&gt;
+&lt;span class="badge border border-info bg-info"&gt;5&lt;/span&gt;
+&lt;span class="badge border border-warning bg-warning"&gt;5&lt;/span&gt;
+&lt;span class="badge border border-danger bg-danger"&gt;5&lt;/span&gt;
+&lt;span class="badge border border-dark bg-dark"&gt;5&lt;/span&gt;
+&lt;span class="badge border border-light bg-light text-light-emphasis"&gt;5&lt;/span&gt;</code>
+<code>&lt;span class="badge rounded-pill text-primary bg-primary-subtle"&gt;5&lt;/span&gt;
+&lt;span class="badge rounded-pill text-secondary bg-secondary-subtle"&gt;5&lt;/span&gt;
+&lt;span class="badge rounded-pill text-success bg-success-subtle"&gt;5&lt;/span&gt;
+&lt;span class="badge rounded-pill text-info bg-info-subtle"&gt;5&lt;/span&gt;
+&lt;span class="badge rounded-pill text-warning bg-warning-subtle"&gt;5&lt;/span&gt;
+&lt;span class="badge rounded-pill text-danger bg-danger-subtle"&gt;5&lt;/span&gt;
+&lt;span class="badge rounded-pill text-dark bg-dark-subtle"&gt;5&lt;/span&gt;
+&lt;span class="badge rounded-pill text-dark bg-light-subtle"&gt;5&lt;/span&gt;</code>
+<code>&lt;span class="badge border text-primary border-primary-subtle"&gt;&lt;i class="ri-star-line"&gt;&lt;/i&gt;&lt;/span&gt;
+&lt;span class="badge border text-secondary border-secondary-subtle"&gt;&lt;i class="ri-mail-line"&gt;&lt;/i&gt;&lt;/span&gt;
+&lt;span class="badge border text-success border-success-subtle"&gt;&lt;i class="ri-check-line"&gt;&lt;/i&gt;&lt;/span&gt;
+&lt;span class="badge border text-info border-info-subtle"&gt;&lt;i class="ri-information-line"&gt;&lt;/i&gt;&lt;/span&gt;
+&lt;span class="badge border text-warning border-warning-subtle"&gt;&lt;i class="ri-error-warning-line"&gt;&lt;/i&gt;&lt;/span&gt;
+&lt;span class="badge border text-danger border-danger-subtle"&gt;&lt;i class="ri-close-line"&gt;&lt;/i&gt;&lt;/span&gt;
+&lt;span class="badge border text-dark border-dark-subtle"&gt;&lt;i class="ri-lock-line"&gt;&lt;/i&gt;&lt;/span&gt;
+&lt;span class="badge border text-dark border-light-subtle"&gt;&lt;i class="ri-settings-4-line"&gt;&lt;/i&gt;&lt;/span&gt;</code></pre>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <!--End col-->
+     </div>
+     <!--End row-->
+    </div>
+    <!--End container-fluid-->
+   </main>
+   <!--End app-wrapper-->
+   <div aria-labelledby="offcanvasRightLabel" class="offcanvas offcanvas-end border-0 data-theme-colors layout-customizer" id="offcanvasRight" tabindex="-1">
+    <div class="flex-wrap align-items-center bg-primary bg-gradient p-5 offcanvas-header">
+     <p class="m-0 text-white fw-semibold fs-16" id="offcanvasRightLabel">
+      Theme Customization
+     </p>
+     <button aria-label="Close" class="btn-close btn-close-white ms-auto" data-bs-dismiss="offcanvas" type="button">
+     </button>
+    </div>
+    <div class="offcanvas-body p-0">
+     <div class="h-100" data-simplebar="">
+      <div class="p-6">
+       <h6 class="mb-5 fw-semibold">
+        Layout:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="customizer-layout01" name="data-layout" type="radio" value="vertical"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="customizer-layout01">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Vertical
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="customizer-layout02" name="data-layout" type="radio" value="horizontal"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="customizer-layout02">
+           <span class="d-flex h-100 flex-column">
+            <span class="bg-light-subtle d-flex py-1 px-3 gap-1 align-items-center">
+             <span class="d-block p-1 bg-light rounded me-1">
+             </span>
+             <span class="d-block p-1 pb-0 px-2 bg-light ms-auto">
+             </span>
+             <span class="d-block p-1 pb-0 px-2 bg-light">
+             </span>
+            </span>
+            <span class="bg-light-subtle d-flex gap-1 pt-1 pb-4 px-3 border-primary-subtle border-top">
+             <span class="d-block p-1 pb-0 px-2 bg-light">
+             </span>
+             <span class="d-block p-1 pb-0 px-2 bg-light">
+             </span>
+             <span class="d-block p-1 pb-0 px-2 bg-light">
+             </span>
+            </span>
+            <span class="d-block h-100 bg-primary-subtle mx-3 mb-2 mt-n3 rounded-2">
+            </span>
+            <span class="bg-light-subtle d-block p-1 mt-auto">
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Horizontal
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="customizer-layout03" name="data-layout" type="radio" value="semibox"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="customizer-layout03">
+           <span class="d-flex gap-1 h-100 p-1">
+            <span class="flex-shrink-0 mb-3">
+             <span class="d-block p-1 px-1 bg-light rounded mb-1 mx-1">
+             </span>
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle my-2 mx-1 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Semi Box
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <h6 class="my-5 fw-semibold">
+        Content Width:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="defaultContent" name="data-content-width" type="radio" value="default"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="defaultContent">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Default
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="boxLayout" name="data-content-width" type="radio" value="box"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="boxLayout">
+           <span class="d-flex h-100 px-3">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-2 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Box
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <h6 class="my-5 fw-semibold">
+        Layout Direction:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="ltrMode" name="dir" type="radio" value="ltr"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="ltrMode">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0 order-1">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          LTR
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="rtlMode" name="dir" type="radio" value="rtl"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="rtlMode">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          RTL
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <h6 class="my-5 fw-semibold">
+        Layout Mode:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div>
+          <input checked="" class="form-check-input" id="layout-light" name="data-bs-theme" type="radio" value="light"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="layout-light">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Light
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="layout-dark" name="data-bs-theme" type="radio" value="dark"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2 bg-dark" for="layout-dark">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-white bg-opacity-10 d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-white bg-opacity-10 rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-white bg-opacity-10">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-white bg-opacity-10">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-white bg-opacity-10">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-white bg-opacity-10 d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-light bg-opacity-10 m-3 rounded-2">
+              </span>
+              <span class="bg-white bg-opacity-10 d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Dark
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="automode" name="data-bs-theme" type="radio" value="auto"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="automode">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          System
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <h6 class="my-5 fw-semibold">
+        Sidebar Size:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="sidebar-default" name="data-sidebar" type="radio" value="default"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-default">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Default
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="sidebar-medium" name="data-sidebar" type="radio" value="medium"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-medium">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Medium
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="sidebar-icon" name="data-sidebar" type="radio" value="icon"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-icon">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-1">
+              <span class="d-block p-1 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Icon
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="sidebar-icon-hover" name="data-sidebar" type="radio" value="icon-hover"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-icon-hover">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-1">
+              <span class="d-block p-1 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Icon hover
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <h6 class="my-5 fw-semibold">
+        Sidebar Color:
+       </h6>
+       <div class="row gy-3">
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input checked="" class="form-check-input" id="sidebar-light" name="data-sidebar-color" type="radio" value="light"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-light">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-light-subtle d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Light
+         </h5>
+        </div>
+        <div class="col-6">
+         <div class="border overflow-hidden rounded-2">
+          <input class="form-check-input" id="sidebar-dark" name="data-sidebar-color" type="radio" value="dark"/>
+          <label class="form-check-label p-0 avatar-3xl w-100 rounded-2" for="sidebar-dark">
+           <span class="d-flex h-100">
+            <span class="flex-shrink-0">
+             <span class="bg-primary d-flex h-100 flex-column gap-1 p-2">
+              <span class="d-block p-1 px-2 bg-light-subtle opacity-25 rounded mb-2">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light-subtle opacity-25">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light-subtle opacity-25">
+              </span>
+              <span class="d-block p-1 px-2 pb-0 bg-light-subtle opacity-25">
+              </span>
+             </span>
+            </span>
+            <span class="flex-grow-1">
+             <span class="d-flex h-100 flex-column">
+              <span class="bg-light-subtle d-block p-1">
+              </span>
+              <span class="d-block h-100 bg-primary-subtle m-3 rounded-2">
+              </span>
+              <span class="bg-light-subtle d-block p-1 mt-auto">
+              </span>
+             </span>
+            </span>
+           </span>
+          </label>
+         </div>
+         <h5 class="fs-13 text-center mt-2">
+          Dark
+         </h5>
+        </div>
+        <!-- end col -->
+       </div>
+       <div class="my-5" id="sidebar-color">
+        <h6 class="mb-0 fw-semibold">
+         Primary Color
+        </h6>
+        <p class="text-muted">
+         Choose a color of Primary.
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+         <div class="form-check sidebar-setting card-radio">
+          <input checked="" class="form-check-input" id="themeColor-01" name="data-theme-colors" type="radio" value="default"/>
+          <label class="form-check-label avatar-md rounded" for="themeColor-01">
+          </label>
+         </div>
+         <div class="form-check sidebar-setting card-radio">
+          <input class="form-check-input" id="themeColor-02" name="data-theme-colors" type="radio" value="cyan"/>
+          <label class="form-check-label avatar-md rounded" for="themeColor-02">
+          </label>
+         </div>
+         <div class="form-check sidebar-setting card-radio">
+          <input class="form-check-input" id="themeColor-03" name="data-theme-colors" type="radio" value="blue"/>
+          <label class="form-check-label avatar-md rounded" for="themeColor-03">
+          </label>
+         </div>
+         <div class="form-check sidebar-setting card-radio">
+          <input class="form-check-input" id="themeColor-04" name="data-theme-colors" type="radio" value="purple"/>
+          <label class="form-check-label avatar-md rounded" for="themeColor-04">
+          </label>
+         </div>
+        </div>
+       </div>
+       <div class="flex items-center justify-end gap-2 modal-footer pt-6 border-top">
+        <button class="btn btn-light" id="resetBtn" type="button">
+         <i class="ri-reset-right-line">
+         </i>
+         Reset Layouts
+        </button>
+        <button class="btn btn-danger" type="button">
+         <i class="ri-shopping-bag-3-line">
+         </i>
+         Buy Now
+        </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+   <!-- Begin scroll top -->
+   <div class="progress-wrap d-flex align-items-center justify-content-center cursor-pointer h-40px w-40px position-fixed" id="progress-scroll">
+    <svg class="progress-circle w-100 h-100 position-absolute" viewbox="0 0 100 100">
+     <circle class="progress" cx="50" cy="50" r="45">
+     </circle>
+    </svg>
+    <i class="ri-arrow-up-line fs-16 z-1 position-relative text-primary">
+    </i>
+   </div>
+   <!-- END scroll top -->
+   <!-- Begin Footer -->
+   <footer class="footer">
+    <div class="container-fluid">
+     <div class="d-flex justify-content-between align-items-center gap-2">
+      <script>
+       document.write(new Date().getFullYear())
+      </script>
+      Copyright© StarCode
+      <div class="text-sm-end d-none d-sm-block">
+       Design &amp; Custom by StarCode
+      </div>
+     </div>
+    </div>
+   </footer>
+   <!-- END Footer -->
+  </div>
+  <!-- End Begin page -->
+  <!-- JAVASCRIPT -->
+  <script src="assets/libs/swiper/swiper-bundle.min.js">
+  </script>
+  <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js">
+  </script>
+  <script src="assets/libs/simplebar/simplebar.min.js">
+  </script>
+  <script src="assets/js/scroll-top.init.js">
+  </script>
+  <script src="assets/libs/prismjs/prism.js">
+  </script>
+  <!--App js-->
+  <script src="assets/js/app.js">
+  </script>
+ 
+
+
+</body>
+</html>
